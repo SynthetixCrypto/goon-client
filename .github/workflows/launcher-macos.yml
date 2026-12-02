@@ -1,0 +1,33 @@
+name: Launcher (macOS DMG)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dmg:
+    runs-on: macos-latest # Apple Silicon (arm64)
+    defaults:
+      run:
+        working-directory: GoonLauncher
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: GoonLauncher
+
+      - name: Build .app and .dmg
+        run: bash scripts/build-macos.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GoonClient-macOS-arm64
+          path: GoonLauncher/target/release/**/*.dmg
+          if-no-files-found: error
