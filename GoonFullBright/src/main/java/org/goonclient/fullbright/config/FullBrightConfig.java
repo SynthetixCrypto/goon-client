@@ -1,0 +1,26 @@
+package org.goonclient.fullbright.config;
+
+import org.goonclient.fullbright.FullBright;
+import org.goonclient.goonconfig.api.config.v1.Config;
+import org.goonclient.goonconfig.api.config.v1.annotations.Slider;
+import org.goonclient.goonconfig.api.config.v1.annotations.Switch;
+
+public class FullBrightConfig extends Config {
+    public FullBrightConfig() {
+        super(FullBright.ID + ".json", FullBright.NAME, Category.QOL);
+
+        loadFrom("patcher.toml");
+    }
+
+    @Switch(
+            title = "Enable FullBright"
+    )
+    public boolean enable = true;
+
+    @Slider(
+            title = "Light Level",
+            description = "The light level everything is rendered at. Server-side logic such as mob spawning is unaffected.",
+            max = 15f, step = 1f
+    )
+    public int lightLevel = 15;
+}

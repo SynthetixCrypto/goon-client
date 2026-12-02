@@ -1,0 +1,13 @@
+node_modules/
+
+# GitHub Pages build output (assembled in CI, deployed via GitHub Actions)
+_site/
+
+# Mod jar cache for the compatibility checker
+scripts/.cache/
+
+data/goonclient/mods.json
+
+scripts/packwiz
+scripts/packwiz-upstream
+scripts/packwiz*-linux.zip

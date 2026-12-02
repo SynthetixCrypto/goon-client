@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"compatibilityLevel": "JAVA_21",
+	"minVersion": "0.7",
+	"package": "org.goonclient.goonnametag.mixin",
+	"plugin": "org.goonclient.goonnametag.plugin.GoonNametagMixinPlugin",
+	"injectors": {
+		"maxShiftBy": 5,
+		"defaultRequire": 1
+	},
+	"client": [
+		"client.Mixin_ApplyScaling",
+		"client.Mixin_EnableSelfNametag",
+		"client.Mixin_RemoveNametags",
+		"client.Mixin_RemoveNametagsAvatar",
+		"client.Mixin_RemoveNametagsLiving",
+		"client.Mixin_ShowInInventory"
+	]
+}

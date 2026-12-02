@@ -1,0 +1,17 @@
+id = "Gapz72zt"
+enabled = true
+hidden = false
+name = "Redaction"
+filename = "REDACTION-2.2.0+1.21.1.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gapz72zt/versions/h59rcEZV/REDACTION-2.2.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "8aaaa140067c5e0ddc7bde07180ca79c90e142d328760f8acdc7b3fec45bfe5076d387a5a5087f7c1667982112b1625dd812f50d35ec5d979c6efd132033eec5"
+
+[update]
+[update.modrinth]
+mod-id = "Gapz72zt"
+version = "h59rcEZV"

@@ -1,0 +1,8 @@
+{
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "package": "org.goonclient.goonconfig.internal.mixin.init",
+  "plugin": "org.goonclient.goonconfig.internal.GoonConfigEarlyMixinInit",
+  "verbose": true,
+  "target": "@env(INIT)"
+}

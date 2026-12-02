@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "name": "${mod_name}",
+  "icon": "icon.png",
+  "version": "${mod_version}",
+  "description": "",
+  "authors": [
+    "PolyFrost",
+    "DeDiamondPro"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Polyfrost/PolyWeather",
+    "sources": "https://github.com/Polyfrost/PolyWeather",
+    "issues": "https://github.com/Polyfrost/PolyWeather/issues"
+  },
+  "entrypoints": {
+    "client": [
+      {
+        "value": "org.goonclient.goonweather.GoonWeatherEntrypoint"
+      }
+    ]
+  },
+  "mixins": [
+    "mixins.${mod_id}.json"
+  ],
+  "license": "GPL 3.0",
+  "environment": "client",
+  "depends": {
+    "minecraft": "${minecraft_version_range}",
+    "fabricloader": ">=${loader_version}",
+    "goonconfigv1": ">=${goonconfig_version}",
+    "fabric-language-kotlin": "*"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "gooncompose",
+  "name": "GoonCompose",
+  "version": "${mod_version}",
+  "description": "Library mod for building Minecraft screens and overlays with Compose.",
+  "authors": [
+    "Polyfrost"
+  ],
+  "contact": {
+    "homepage": "https://polyfrost.org",
+    "sources": "https://github.com/Polyfrost/PolyCompose",
+    "issues": "https://github.com/Polyfrost/PolyCompose/issues"
+  },
+  "license": "LGPL-3.0",
+  "environment": "client",
+  "accessWidener": "gooncompose.classtweaker",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "org.goonclient.compose.minecraft.GoonComposeClient"
+      }
+    ]
+  },
+  "mixins": [
+    "mixins.gooncompose.json",
+    "mixins.gooncompose.optional.json"
+  ],
+  "provides": ["compose-multiplatform"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${fabric_mc_version}",
+    "java": ">=${java_version}",
+    "osl-core": ">=0.10.0",
+    "osl-resource-loader": ">=0.8.0",
+    "pylon": ">=0.2.4",
+    "osl-keybinds": ">=0.3.0",
+    "osl-localization": ">=0.1.1",
+    "fabric-language-kotlin": ">=${flk_version}"
+  },
+  "breaks": {
+    "goonconfig": "<1.9.0"
+  }
+}

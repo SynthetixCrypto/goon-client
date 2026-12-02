@@ -1,0 +1,43 @@
+goonconfig.huds.edit=Edit HUD...
+
+goonconfig.huds.all=All
+goonconfig.huds.pvp=PvP
+goonconfig.huds.info=World & Server
+goonconfig.huds.player=Player
+
+goonconfig.hudeditor.title=HUD Editor
+goonconfig.hudeditor.designer.title=Designer
+goonconfig.hudeditor.settings.title=Settings
+goonconfig.hudeditor.general.title=Component Options
+goonconfig.hudeditor.choosesomething=Click on an element to continue.
+goonconfig.hudeditor.cantedit.aslegacy=This HUD is running in legacy compatibility mode and cannot be edited.
+
+goonconfig.hudeditor.padding.title=ALIGNMENT & PADDING
+goonconfig.hudeditor.padding.info=These settings control the distance between the edge of the background and the HUD, as well as its alignment.
+goonconfig.hudeditor.padding.between=Pad between
+goonconfig.hudeditor.padding.edges=Edge padding
+goonconfig.hudeditor.staticwidth=Static width
+goonconfig.hudeditor.corner.radius=Corner radius
+
+goonconfig.hudeditor.color.title=COLORS
+goonconfig.hudeditor.color.info=These settings control the color of the HUD element.
+goonconfig.hudeditor.bg.color.info=These settings control the color of the background.
+
+goonconfig.hudeditor.component.title=Component settings
+goonconfig.hudeditor.component.info=These settings control the size and alignment of the component.
+goonconfig.hudeditor.component.notimplemented=Unfortunately, this component is not currently supported by the HUD editor.\nIf you are a developer, please contact GoonClient for more information.
+
+goonconfig.hudeditor.color.fill=Fill color
+goonconfig.hudeditor.color.border=Border color
+
+goonconfig.hudeditor.opacity=Opacity
+goonconfig.hudeditor.rotation=Rotation
+goonconfig.hudeditor.radii=Corner radius
+goonconfig.hudeditor.skew=Skew
+
+goonconfig.hudeditor.text.title=TEXT OPTIONS
+goonconfig.hudeditor.text.example=The quick brown fox jumps over the lazy dog
+goonconfig.hudeditor.text.size=Font size
+goonconfig.hudeditor.text.weight=Weight
+goonconfig.hudeditor.text.font=Font
+goonconfig.hudeditor.text.effects=Case type

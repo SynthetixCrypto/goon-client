@@ -1,0 +1,42 @@
+# Build output
+build/
+out/
+bin/
+target/
+.gradle/
+.kotlin/
+run/
+!**/src/**/run/
+node_modules/
+dist/
+.turbo/
+.svelte-kit/
+*.class
+*.log
+
+# IDEs
+.idea/
+.vscode/
+.fleet/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.keystore
+*.jks
+
+# Proprietary Epic Online Services SDK binaries (not redistributable)
+GoonPlus/src/main/resources/natives/*EOSSDK*

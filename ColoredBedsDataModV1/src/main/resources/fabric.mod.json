@@ -1,0 +1,18 @@
+{
+    "schemaVersion": 1,
+    "id": "coloredbedsdata",
+    "version": "${version}",
+    "name": "ColoredBedsData",
+    "description": "Cycles through every Hypixel Bed Wars map with the map selector and records bed colors per side for colored beds.",
+    "authors": ["Polyfrost"],
+    "environment": "client",
+    "entrypoints": {
+        "client": ["org.goonclient.coloredbedsdata.ColoredBedsData"]
+    },
+    "depends": {
+        "minecraft": "~26.3",
+        "fabricloader": ">=0.20.1",
+        "fabric-api": "*",
+        "hypixel-mod-api": ">=1.0.2"
+    }
+}

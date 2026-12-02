@@ -1,0 +1,19 @@
+name = "Goon Client 1.21.10 Fabric [Utility]"
+author = "Goon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "Utility"
+id = "utility-1.21.10-fabric"
+update-url = "oneclient/generated/utility-1.21.10-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "90f227501aebb1554caa990978616a64e062cd1d6b3780ba014cdcceaf537a27"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.10"

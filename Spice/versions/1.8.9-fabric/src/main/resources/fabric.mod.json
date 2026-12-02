@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "spice",
+  "version": "${version}",
+  "name": "Spice",
+  "description": "optimization & qol mod for minecraft 1.8 and 1.12",
+  "authors": [
+    "Polyfrost",
+    "zani"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Polyfrost/Spice#readme",
+    "sources": "https://github.com/Polyfrost/Spice"
+  },
+  "license": "GPL-3.0",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "org.goonclient.spice.platform.impl.fabric.FabricInitializer"
+    ]
+  },
+  "mixins": [
+    "spice.mixins.json",
+    "transformer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.19",
+    "minecraft": "${mcVersionStr}"
+  }
+}

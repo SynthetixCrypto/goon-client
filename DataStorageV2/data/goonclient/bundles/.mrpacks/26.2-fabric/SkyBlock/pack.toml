@@ -1,0 +1,19 @@
+name = "Goon Client 26.2 Fabric [SkyBlock]"
+author = "Goon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = false
+category = "SkyBlock"
+id = "skyblock-26.2-fabric"
+update-url = "oneclient/generated/skyblock-26.2-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3dab8a235c51eef7677c6a3c36f92e2faa45ac62b478f98da0782271fc5b233e"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.2"

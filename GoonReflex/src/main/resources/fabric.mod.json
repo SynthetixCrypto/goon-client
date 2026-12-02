@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "goonreflex",
+  "version": "${version}",
+  "name": "GoonReflex",
+  "description": "Driver-level NVIDIA Reflex / AMD Anti-Lag 2 / macOS Metal input latency reduction implementation for Minecraft Vulkan (26.2+, or 1.21.11/26.1 with Polydium)",
+  "environment": "client",
+  "mixins": ["goonreflex.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19",
+    "minecraft": "~${minecraft}"${polydium}
+  }
+}

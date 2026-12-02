@@ -1,0 +1,74 @@
+{
+  "lobby/startup": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/startup",
+        "stream": false
+      }
+    ]
+  },
+  "lobby/day": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/day",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/night": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/night",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/golden": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/golden",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/aurora": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/aurora",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/interior_building": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/interior_building",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/interior_cave": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/interior_cave",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/nether": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/nether",
+        "stream": true
+      }
+    ]
+  },
+  "lobby/the_end": {
+    "sounds": [
+      {
+        "name": "goonplus:lobby/the_end",
+        "stream": true
+      }
+    ]
+  }
+}

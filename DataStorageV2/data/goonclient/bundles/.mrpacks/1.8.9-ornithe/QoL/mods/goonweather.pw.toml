@@ -1,0 +1,16 @@
+id = "r8Cr8YRg"
+enabled = true
+hidden = false
+name = "PolyWeather"
+filename = "polyweather-1.3.3+1.8.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/TxT0Q1dk/polyweather-1.3.3%2B1.8.9.jar"
+hash-format = "sha512"
+hash = "0b27cb2f5770152b2ba3bff3f48ab3cfc82026d632a8f9e43729ef3db3a8dabf2d95ac504b4bf76de7c56d12470e7770a2964dbc81c79d5039417abd721bca59"
+
+[update]
+[update.modrinth]
+mod-id = "r8Cr8YRg"
+version = "TxT0Q1dk"

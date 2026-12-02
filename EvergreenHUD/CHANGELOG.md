@@ -1,0 +1,24 @@
+## 3.10.2
+- Fixed the player preview jittering on 1.8.9
+- Fixed the player preview nametag setting being overridden by other mods
+- Added a Style option to the Player Head HUD: Face, Flat (the default, same as before) or 3D
+- Needs GoonCompose 3.0.7
+
+## 3.10.1
+- Performance improvements: the media and lyrics HUDs do much less work while idle, and several HUDs allocate less each frame
+- Fixed sprites not loading from protected server resource packs
+
+## 3.10.0
+- Updated to GoonConfig 1.9.0, which needs GoonCompose installed
+
+## 3.9.19
+- Updated to GoonConfig 1.8.0
+- Added FPS lows, and percentiles are now shown as FPS
+- Added an option to show only the number in the keystrokes CPS counter
+- Added more HUD options and fixed several HUD bugs
+- Anchored the lyrics HUD to the media card
+- Performance improvements
+
+## 3.9.18
+- Use vanilla FPS counter for FPS hud
+- Fixed media hud controlling music even when It's not actually shown

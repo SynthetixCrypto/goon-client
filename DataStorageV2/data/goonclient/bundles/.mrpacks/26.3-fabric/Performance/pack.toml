@@ -1,0 +1,22 @@
+name = "Goon Client 26.3 Fabric [Performance]"
+author = "Goon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "Performance"
+id = "performance-26.3-fabric"
+update-url = "oneclient/generated/performance-26.3-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d97182d85687855e58064dca52304ae3e15da1bd2b0141d85cd2e55e2c2b6cf8"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
+
+[options]
+acceptable-game-versions = []

@@ -1,0 +1,25 @@
+goonconfig.search=Search
+goonconfig.search.placeholder=Search for something...
+goonconfig.search.nonefound=Nothing found. Try searching for something else?
+goonconfig.button.default=Click
+
+goonconfig.keybinds.none=Not bound
+goonconfig.keybinds.recording=Recording...
+
+goonconfig.align=Align
+goonconfig.align.start=Start
+goonconfig.align.center=Center
+goonconfig.align.end=End
+
+goonconfig.width=Width:
+goonconfig.height=Height:
+
+goonconfig.fweight.100=Thin
+goonconfig.fweight.200=Extra light
+goonconfig.fweight.300=Light
+goonconfig.fweight.400=Regular
+goonconfig.fweight.500=Medium
+goonconfig.fweight.600=Semi bold
+goonconfig.fweight.700=Bold
+goonconfig.fweight.800=Extra bold
+goonconfig.fweight.900=Black

@@ -1,0 +1,27 @@
+classTweaker v1 official
+
+#? if >= 1.21.11 {
+accessible method net/minecraft/world/entity/projectile/arrow/AbstractArrow isInGround ()Z
+#?}
+
+#? if > 1.21.1 && < 1.21.11 {
+#accessible method net/minecraft/world/entity/projectile/AbstractArrow isInGround ()Z
+#?}
+
+#? if <= 1.21.1 {
+#accessible field net/minecraft/world/entity/projectile/AbstractArrow inGround Z
+#?}
+
+#? if = 1.8.9 {
+#accessible field net/minecraft/client/Minecraft timer Lnet/minecraft/client/Timer;
+#inject-interface net/minecraft/client/Timer org/goonclient/goonhitbox/legacy/TimerCompat
+#inject-interface net/minecraft/client/Options org/goonclient/goonhitbox/legacy/OptionsCompat
+#inject-interface net/minecraft/client/multiplayer/ClientLevel org/goonclient/goonhitbox/legacy/ClientLevelCompat
+#inject-interface net/minecraft/world/level/Level org/goonclient/goonhitbox/legacy/LevelCompat
+#inject-interface net/minecraft/world/entity/Entity org/goonclient/goonhitbox/legacy/EntityCompat
+#inject-interface net/minecraft/world/phys/AABB org/goonclient/goonhitbox/legacy/AABBCompat
+#inject-interface net/minecraft/client/renderer/LevelRenderer org/goonclient/goonhitbox/legacy/LevelRendererCompat
+#inject-interface com/mojang/blaze3d/vertex/BufferBuilder org/goonclient/goonhitbox/legacy/VertexConsumerCompat
+#inject-interface net/minecraft/entity/projectile/FireballEntity org/goonclient/goonhitbox/legacy/Fireball
+#inject-interface net/minecraft/entity/projectile/SmallFireballEntity org/goonclient/goonhitbox/legacy/Fireball
+#?}

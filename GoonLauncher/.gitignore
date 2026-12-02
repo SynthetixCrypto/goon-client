@@ -1,0 +1,6 @@
+/target
+.DS_Store
+/.idea
+GoonLauncher.iml
+
+/packages/goonclient_app/icons/generated/

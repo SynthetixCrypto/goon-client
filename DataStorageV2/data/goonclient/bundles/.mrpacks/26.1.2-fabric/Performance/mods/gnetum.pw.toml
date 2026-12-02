@@ -1,0 +1,17 @@
+id = "7MoE34WK"
+enabled = true
+hidden = false
+name = "Gnetum"
+filename = "Gnetum-4.6.5+26.1.2-fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/7MoE34WK/versions/k2ABEhJA/Gnetum-4.6.5%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "a4e63e1ff685f5c18b4452066a699667002965d522aedeaa63d231850e52c08ff4048acc45f1413adafb89cd3bfd03526f397bd778ae2797af3eb45c3beae025"
+
+[update]
+[update.modrinth]
+mod-id = "7MoE34WK"
+version = "k2ABEhJA"

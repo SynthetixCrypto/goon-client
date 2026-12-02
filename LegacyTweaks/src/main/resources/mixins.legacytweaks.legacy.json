@@ -1,0 +1,22 @@
+{
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.8",
+  "package": "org.goonclient.legacytweaks.mixins",
+  "injectors": {
+    "maxShiftBy": 5
+  },
+  "client": [
+    "EntityRendererMixin",
+    "ItemRendererMixin",
+    "MixinLayerCape",
+    "RenderFishMixin",
+    "RenderItemMixin",
+    "RenderSnowballMixin",
+    "compat.MixinLayerCape"
+  ],
+  "verbose": true,
+  "mixins": [
+    "MixinEntity",
+    "MixinEntityPlayer"
+  ]
+}

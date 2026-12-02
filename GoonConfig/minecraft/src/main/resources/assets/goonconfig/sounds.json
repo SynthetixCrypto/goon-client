@@ -1,0 +1,58 @@
+{
+  "ui.open": {
+    "sounds": [
+      "goonconfig:ui/open"
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      "goonconfig:ui/close"
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      "goonconfig:ui/click"
+    ]
+  },
+  "ui.slider": {
+    "sounds": [
+      "goonconfig:ui/slider"
+    ]
+  },
+  "ui.pad_loop": {
+    "sounds": [
+      {
+        "name": "goonconfig:ui/pad_loop",
+        "stream": true
+      }
+    ]
+  },
+  "ui.mc_ambient": {
+    "sounds": [
+      { "name": "goonconfig:ambient/trees", "stream": true },
+      { "name": "goonconfig:ambient/moog_1", "stream": true },
+      { "name": "goonconfig:ambient/moog_2", "stream": true },
+      { "name": "goonconfig:ambient/lullaby", "stream": true }
+    ]
+  },
+  "ui.mc_ambient.trees": {
+    "sounds": [
+      { "name": "goonconfig:ambient/trees", "stream": true }
+    ]
+  },
+  "ui.mc_ambient.moog_1": {
+    "sounds": [
+      { "name": "goonconfig:ambient/moog_1", "stream": true }
+    ]
+  },
+  "ui.mc_ambient.moog_2": {
+    "sounds": [
+      { "name": "goonconfig:ambient/moog_2", "stream": true }
+    ]
+  },
+  "ui.mc_ambient.lullaby": {
+    "sounds": [
+      { "name": "goonconfig:ambient/lullaby", "stream": true }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.8",
+  "package": "org.goonclient.numericalenchantments.mixins",
+  "injectors": {
+    "maxShiftBy": 5
+  },
+  "client": [
+    "EnchantmentMixin",
+    "InventoryEffectRendererMixin"
+  ],
+  "verbose": true
+}

@@ -1,0 +1,22 @@
+{
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.8",
+  "package": "org.goonclient.betterscreens.mixins",
+  "injectors": {
+    "maxShiftBy": 5
+  },
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "GuiContainerMixin",
+    "GuiScreenMixin_BackgroundOpacity",
+    "GuiScreenMixin_Scale",
+    "InventoryEffectRendererMixin",
+    "ScaledResolutionMixin",
+    "containeropacity.GuiChestMixin",
+    "containeropacity.GuiInventoryMixin"
+  ],
+  "verbose": true,
+  "mixins": [
+    "ForgeHooksClientMixin"
+  ]
+}

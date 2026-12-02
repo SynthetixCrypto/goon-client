@@ -1,0 +1,8 @@
+## 1.1.3
+- Fixed stale 1.8.9 light outside the lightmap
+
+## 1.1.2
+- Updated to GoonConfig 1.8.0
+
+## 1.1.1
+- Fixed compatibility issues on 1.8.9

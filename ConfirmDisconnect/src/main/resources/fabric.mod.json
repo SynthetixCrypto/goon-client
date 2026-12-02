@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "authors": [
+    "Microcontrollers"
+  ],
+  "contributors": [
+    "Tellinq",
+    "Meoworawr"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "dev.microcontrollers.confirmdisconnect.ConfirmDisconnect"
+    ]
+  },
+  "mixins": [
+    "${mixin_config}"
+  ],
+  "depends": {
+    "minecraft": "${minecraft_version_range}",
+    "fabricloader": ">=${loader_version}",
+    "goonconfigv1": ">=${goonconfig_version}"
+  }
+}

@@ -1,0 +1,17 @@
+id = "QRMV06RW"
+enabled = true
+hidden = false
+name = "Argentum"
+filename = "argentum-1.1.0.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/QRMV06RW/versions/A9Knvoc8/argentum-1.1.0.jar"
+hash-format = "sha512"
+hash = "4849f4dcddf3ceef5ff153e58ada61ec9d368b0504014d65fb3e26819411f4c6e6ae656d5bfd731af7c342421d02bf441a9edea23a315b46dba9a3c235f5ce3b"
+
+[update]
+[update.modrinth]
+mod-id = "QRMV06RW"
+version = "A9Knvoc8"

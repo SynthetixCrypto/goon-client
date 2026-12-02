@@ -1,0 +1,125 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "d77fc5aebb473eff8fa79370e0e90a479b3d5dc18afe5a7e327135268cba5413"
+
+[[files]]
+file = "mods/catharsis.pw.toml"
+hash = "da4465f53c928495ad46dbe1fb57862090353a48a701d94b7ecfdea62e0569a6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "c8cb8715cb5836d09826124e0c92126ea7735782daacd8f2046a99be6164e4bb"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f713d831430abafb49ae940d8c139f87f1c52dfdf7187014cbb4e9a7fbd6293a"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+metafile = true
+
+[[files]]
+file = "mods/hypixel-mod-api.pw.toml"
+hash = "c63fb36f2a2ef39bd80c5e00863c48b11c8afafaf2d509756cca9b746e874f6e"
+metafile = true
+
+[[files]]
+file = "mods/iconographic.pw.toml"
+hash = "37f65749481e9e85c93f2daa82c9dac09196066c5b8f47e2dd7e94d233484a93"
+metafile = true
+
+[[files]]
+file = "mods/legacyskyblock.pw.toml"
+hash = "70408074c357bb3c8d47498c663b4a5618b8277df3505b71f740fa5718016f06"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "17243ce7b640e3407af7376876002b8239e30385ebae9a3896130a0e031879af"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "f23b740e91b2dfa68bc87ecd7f38095d51779167c6c81d8f46fd5c38f62959ed"
+metafile = true
+
+[[files]]
+file = "mods/skyblock-custom-scoreboard.pw.toml"
+hash = "8fd790ce3a41b83955b1774b9b55bde3ad29c74ebf061c1a5ee640f7fbc218bd"
+metafile = true
+
+[[files]]
+file = "mods/skyblock-item-list.pw.toml"
+hash = "85a84c4c29615f9a9bb3ac9a348a86a90f2609a3a08a33ee0afb71fdf575d35c"
+metafile = true
+
+[[files]]
+file = "mods/skyblock-profile-viewer.pw.toml"
+hash = "431ff8d96fa024b10618e08a6f3f12505b9691cbad6f94c91d508adda0f37b6b"
+metafile = true
+
+[[files]]
+file = "mods/skyblocker-liap.pw.toml"
+hash = "b812a0fd9326b4f6a9e6716e2c0191da3d4c7aa93f9f9341ce6b25b5eede2d34"
+metafile = true
+
+[[files]]
+file = "mods/skycubed.pw.toml"
+hash = "4ead3c329a120d08901857659b00cc754fbbb5a9d0a247b5291e9ddcee956212"
+metafile = true
+
+[[files]]
+file = "mods/skyhanni.pw.toml"
+hash = "3ce480e76d8c4c6dcf7e624b4808b598259540a229216b24084a699684d58741"
+metafile = true
+
+[[files]]
+file = "mods/skyocean.pw.toml"
+hash = "1e2da2acbe00f35040e712ec3ca5d9349886173c32c2c78c882e99f3f951e84c"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "f538f426230b38df5aa7edce8da673b7d8a2aadae4ae419e7b176524c6554bd2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bazaar-graph-fix.pw.toml"
+hash = "ca77a350fd1c3a6a29f45e0ba92e7bab12485d39b4e7a3efc4fb15c7411b19d4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/darkmodeskyblock.pw.toml"
+hash = "6a1a15343ce885de9cee53fe171699659dbbb06d44b0a2763ff02123da610bab"
+metafile = true
+
+[[files]]
+file = "resourcepacks/furfsky-reborn.pw.toml"
+hash = "2715230cdcda1dd97fc2d0ca2a49a31e592aa7632e03ebb80e1af958ce74a799"
+metafile = true
+
+[[files]]
+file = "resourcepacks/hypixel-skyblock-enchanted-books.pw.toml"
+hash = "cfdeab24babad11710ddcb69238e03451c5e1f14729a05cac665b8d4ee0c8c78"
+metafile = true
+
+[[files]]
+file = "resourcepacks/hypixel-skyblock-legacy.pw.toml"
+hash = "42825b8715222b12825e8ef3b908ba329fe1b1bc0b39f8cb40501cc0098e74ac"
+metafile = true
+
+[[files]]
+file = "resourcepacks/obe-x-hypixel-skyblock.pw.toml"
+hash = "bd600a6af78a7c3f31bf007e02fb42c634fe23b5e014f79676df8e077f9ce703"
+metafile = true
+
+[[files]]
+file = "resourcepacks/skyblock-dark-ui.pw.toml"
+hash = "0f5ca8d8c5fb949faafdf684d79abf146892bf78600f9ac1358f7fdb4944151d"
+metafile = true

@@ -1,0 +1,11 @@
+# 2.0.12
+- Fixed both elytra icons drawing with Crosshair Addons 2.2
+
+# 2.0.11
+- Fixed compatibility with Polydium crosshair deferral on legacy versions
+
+# 2.0.10
+- Updated to GoonConfig 1.8.0
+
+# 2.0.9
+- Mirror debug crosshair when it should be

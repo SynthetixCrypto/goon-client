@@ -1,0 +1,20 @@
+package org.goonclient.flashbacklegacy.shim.net.minecraft.core;
+
+import com.mojang.serialization.Keyable;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.resources.Identifier;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.resources.ResourceKey;
+
+import java.util.Map;
+import java.util.Set;
+
+public interface Registry<T> extends IdMap, Keyable, HolderLookup.RegistryLookup {
+    Set<Identifier> keySet();
+
+    T getValue(Identifier id);
+
+    Set<Map.Entry<ResourceKey, T>> entrySet();
+
+    default Identifier getKey(T value) {
+        return null;
+    }
+}

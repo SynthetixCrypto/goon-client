@@ -1,0 +1,16 @@
+id = "eHe8QhtD"
+enabled = true
+hidden = true
+name = "PolyCompose"
+filename = "polycompose-1.8.9-ornithe-3.0.10.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/hexiUoUr/polycompose-1.8.9-ornithe-3.0.10.jar"
+hash-format = "sha512"
+hash = "c571edbb673765c52ac2d6eb65722a4c8dce2175175f9d8ee039db5ce598ecd27406e3c3a841c91aa08e783e535bca1d655720b98a6946e50312354526e72e6b"
+
+[update]
+[update.modrinth]
+mod-id = "eHe8QhtD"
+version = "hexiUoUr"

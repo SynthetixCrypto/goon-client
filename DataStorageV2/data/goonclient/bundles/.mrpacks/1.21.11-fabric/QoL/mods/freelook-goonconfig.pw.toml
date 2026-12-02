@@ -1,0 +1,17 @@
+id = "S1v2ASLQ"
+enabled = true
+hidden = false
+name = "Freelook"
+filename = "freelook-2.3.5+mc1.21.11.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/r0ttBFz7/freelook-2.3.5%2Bmc1.21.11.jar"
+hash-format = "sha512"
+hash = "5d2bbe550a30ab6dfa84d63b6b871f99e2d4c487790f475683bbe4eca147130cfb9798940e680ae870df20742d2e5571f9dd097d0c0011b277aaea6219800ebc"
+
+[update]
+[update.modrinth]
+mod-id = "S1v2ASLQ"
+version = "r0ttBFz7"

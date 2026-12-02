@@ -1,0 +1,225 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "1f4b29350c218f56a79ef42e169507cc12439197f034eec9f3ee89fe307630ff"
+
+[[files]]
+file = "mods/asynclogger.pw.toml"
+hash = "4482681f8e521dfc537472382c7809b9b37152829d325ae5aa31708e9d7e9026"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "b345d252f408e34a6eaa8aa7202e66d61444c91fa454a75d0a616b39e040af3f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "948da655f964a4eb0a71c8cda6e1c3c06ea6bc72b31f7d2f0e48f238f3552d3e"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "c9b798daee8bcc649f1869ed9fe0da20050b96d85cae36e431a50d4cb5dc0fae"
+metafile = true
+
+[[files]]
+file = "mods/cull-fewer-leaves.pw.toml"
+hash = "c12754a9b95214f622aea27c53160e963cdf1e9868bd45844f8d7d6192eccd2d"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "d5cbe59d5ae22da61c6f70c602f5059c77c66c1ddcca396f90f4cdf9707c3f36"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "47d23654636562fdb040f22132619ae2f15593459643b2c00eab520eb22b4211"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "379c274e8c51661e601956c62f391cca9bdb33556a4b15a5f6118d8d6606d0d7"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+metafile = true
+
+[[files]]
+file = "mods/fastserverpings.pw.toml"
+hash = "8ff2cc0e503f1a13c41b34d87eddb3f60f490471932cb051052d79d69fa1d6cc"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "82052f42f18ac6fba1504f3a1bf68be669c9220228229251383ebeb49be82a67"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "be8043173466213fa14c287e31e4a7d9cad872e2c6e9bcaad86099bc9ef923d3"
+metafile = true
+
+[[files]]
+file = "mods/gnetum.pw.toml"
+hash = "7913e951be45c0f8d21da4eb8922f980c16cf6ea202ddf14bf476f322d3bf2af"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "3f1b0fb4fe5d02a27994ca42cb90bbb136fe7fa8156bfdb666ecfae86f751fdb"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "efb05521aeb9c56e7168d60856459cfc970a68b65df95cb28606321f01e30c64"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "58822a06f33f23dff1b770380dd7bfa54db44d0af7dc27b961d78ef6c571173c"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
+hash = "bf8c20187135a9d7b1695303a0271616b2b7da39ab9d3091366220d2f511be0a"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "21accfe794e575bd4cfb52924a606d79986f6e0c073ee70f4dd1c0fc0fcfe8eb"
+metafile = true
+
+[[files]]
+file = "mods/macos-input-fixes.pw.toml"
+hash = "3df517b1dab2861845e0ce98055c3404dcd7c9b1b6e6d9ce86156baa9378f1a4"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "47aae01124eb921ab1a42d075211b77ef56e58a1c4abab558e38fb24b63692be"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "f349a3fe571506d1b2535ebba4824f95b9d8d85a81ad31e5185b9233444337d9"
+metafile = true
+
+[[files]]
+file = "mods/noxesium.pw.toml"
+hash = "20767425ed606d6b10bcf711412d33bec2ef2f70eb624766639fa6ee44b80946"
+metafile = true
+
+[[files]]
+file = "mods/obe.pw.toml"
+hash = "7f03c73b8d4f63b8fcc7d0de8bb1e173a116de45a2cd37f8fedf9f221988f654"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "c6929860de05f99c287f9140b26987f4c8021935ca29553274a1ab80dbaaabd6"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "4738aabdf655f9099d773034cdd3ec6efeba9c35d59e9e27d303ebbb224b3ad0"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "0fa500232a0cef0837e9d9e17fe39ecce1c218c8efb7647b8ae50d8a06a7bd22"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "5b0c1032d443c7bb3a1288499aa88625ee28c1bb1dcab756ed60859a2db5920d"
+metafile = true
+
+[[files]]
+file = "mods/quick-pack.pw.toml"
+hash = "37cce5a1314b38ffcfe204b9fb7253f3df059d2baedb789d4555697b5ab03239"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "39e28cea7182ee753c933e6689797d08cd91d8cec0261ad1a6507ce13935a228"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "cdfffb5a657a3350299727c5f7a143468fd5a1881591057ba8d05d13f0f4e24a"
+metafile = true
+
+[[files]]
+file = "mods/sciophobia.pw.toml"
+hash = "8e33695f71c0e34c3aa0fc142faf63cf6c8bd63c69a00bf7b603bafd6b8462c5"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "d5d618f50abdf647c41aa2481b324ce406486d68ea93b914163e94398e12a635"
+metafile = true
+
+[[files]]
+file = "mods/slipstream.pw.toml"
+hash = "b9041942f6b6bc7a24225e3ffa159aefca8409d1e88cf4bf70d74827a30534a9"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "d711d62c8e124a44b497c3f28caaef25cf5844b44470532d458db023ee94ea68"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "a76c1a0bdbe11d388eda466ad5b57ed05969c1ff2c45a864491ef2b5ad5faebe"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "855286c19a2254683f502ed3634b163988d86700baca349ed0854cd34fee0691"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "06cf450036470469d7f45b09456d127124b00ac2b8338599bf58994d252c5058"
+metafile = true
+
+[[files]]
+file = "mods/vmp-fabric.pw.toml"
+hash = "cadf80d3da387f37f5364a5a342d9511f9d0fad2cce5fc6cdbf1021ad5368510"
+metafile = true
+
+[[files]]
+file = "mods/windows-priority-boost.pw.toml"
+hash = "228322d53b6db044dd2ff1bb6604c7c525f942ddad6eebf520bc223a6adc0c73"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "48ddd99ab99484fc168ac3786fb4ac874f934fc3ff80cde65a552f5b5c35e62f"
+metafile = true
+
+[[files]]
+file = "mods/zconfig.pw.toml"
+hash = "fae651c488e3646fe4a3a6fe288b6e782b10790e949b24bb2b8e32ec018d5d2a"
+metafile = true
+
+[[files]]
+file = "mods/zfastnoise.pw.toml"
+hash = "f81af4d489a53ee38ebb12a097812376b6c662ad8d652c76148f32c51b976311"
+metafile = true
+
+[[files]]
+file = "mods/zfastsurface.pw.toml"
+hash = "8fe5d3c7ca787110009a34009f13fdd23fc3feac101308b1fea8095e68821f7b"
+metafile = true
+
+[[files]]
+file = "mods/zmaterial-rule-compiler.pw.toml"
+hash = "7aeb6d0d9cf34489a20e4a31158bbc85d023833a3bff07b872f9657e41466483"
+metafile = true

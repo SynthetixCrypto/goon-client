@@ -1,0 +1,40 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+
+[[files]]
+file = "mods/evergreenhud.pw.toml"
+hash = "ba6cc3b3aa6141728c65f6f41a32b1db867f83671a9fd2071f96831f153600e9"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "475aee3d954645ff83abc5dc3211da56e3cfda9d8c8bc32b069913d154e0d9bd"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "d56c3df79f8413a07ae66c3a1e0cf1dff04217f78a678e51a425d900268c65f3"
+metafile = true
+
+[[files]]
+file = "mods/osl.pw.toml"
+hash = "9c01549b68bf96e100f44d07022afe70f8a0e09ac67430d0695c188a0ac49ef9"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "dd895db2dd55db4687e70076d3888dbebd18b258fb18dc376653c5bdfe9dc7ec"
+metafile = true
+
+[[files]]
+file = "mods/pylon.pw.toml"
+hash = "a47e00cf91bcc5c561de3fba55081aca19d9c1db4561fe3581fa09090ce35152"
+metafile = true
+
+[[files]]
+file = "mods/vanillahud.pw.toml"
+hash = "608e1ab747d3bfd4163e9a1777bb732236883c9086158445cfaccbb2dca43454"
+metafile = true

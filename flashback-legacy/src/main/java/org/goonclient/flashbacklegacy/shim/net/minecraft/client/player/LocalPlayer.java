@@ -1,0 +1,27 @@
+package org.goonclient.flashbacklegacy.shim.net.minecraft.client.player;
+
+import net.minecraft.client.entity.living.player.LocalClientPlayerEntity;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.client.multiplayer.ClientPacketListener;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.core.RegistryAccess;
+
+public class LocalPlayer extends AbstractClientPlayer {
+    public LocalPlayer(LocalClientPlayerEntity handle) {
+        super(handle);
+    }
+
+    public ClientPacketListener get$connection() {
+        return new ClientPacketListener(((LocalClientPlayerEntity) handle).networkHandler);
+    }
+
+    public RegistryAccess registryAccess() {
+        return null;
+    }
+
+    public ClientInput get$input() {
+        return new ClientInput(((LocalClientPlayerEntity) handle).input);
+    }
+
+    public void onUpdateAbilities() {
+        ((LocalClientPlayerEntity) handle).syncAbilities();
+    }
+}

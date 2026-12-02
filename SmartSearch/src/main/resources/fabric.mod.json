@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "smartsearch",
+  "version": "${version}",
+  "name": "SmartSearch",
+  "environment": "client",
+  "depends": {
+    "java": ">=21",
+    "goonconfigv1": ">=1.5.0"
+  },
+  "authors": [
+    "Polyfrost",
+    "DeDiamondPro"
+  ],
+  "entrypoints": {
+    "client": [
+      "org.goonclient.smartsearch.entry.FabricEntryPoint"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.7",
+  "package": "org.goonclient.spice.transformer.generated",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "refmap": "transformer.mixins.refmap.json",
+  "plugin": "org.goonclient.spice.platform.impl.fabric.asm.TransformerPlugin",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

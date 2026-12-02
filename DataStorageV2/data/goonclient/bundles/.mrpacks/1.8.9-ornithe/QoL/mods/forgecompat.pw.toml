@@ -1,0 +1,24 @@
+id = "polyfrost-forgecompat"
+enabled = true
+hidden = false
+name = "Forge Compat"
+filename = "forgecompat-1.1.8+1.8.9.jar"
+side = "client"
+type = "normal"
+
+[overrides]
+name = "Forge Compat"
+authors = ["Polyfrost"]
+description = "Run Forge 1.8.9 mods on Fabric."
+
+[download]
+url = "https://github.com/Polyfrost/ForgeCompat/releases/download/v1.1.8/forgecompat-1.1.8%2B1.8.9.jar"
+hash-format = "sha256"
+hash = "a69da19aa49a922311ea5e4653ce846641ca26d44d30ac41597a2da6d630eb21"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^forgecompat-.+\\+1\\.8\\.9\\.jar$"
+slug = "Polyfrost/ForgeCompat"
+tag = "v1.1.8"

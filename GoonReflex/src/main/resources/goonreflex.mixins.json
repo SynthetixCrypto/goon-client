@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "org.goonclient.goonreflex.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FramePathMixin",
+    "MinecraftMixin",
+    "PresentThreadMixin",
+    //? if < 26.1
+    //"RenderSystemMixin",
+    "VulkanBackendMixin",
+    "VulkanGpuSurfaceMixin",
+    "VulkanQueueSubmissionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

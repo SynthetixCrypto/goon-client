@@ -1,0 +1,80 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+
+[[files]]
+file = "mods/behindyou.pw.toml"
+hash = "415db7bd868a262f9c1fad66b40bc048653b5f8eafa9ca73789622de2fb1df30"
+metafile = true
+
+[[files]]
+file = "mods/betternightvision.pw.toml"
+hash = "816c889a599b273ba9c703b7786280af2aab1cabed666d8fb503abb5b4685bcc"
+metafile = true
+
+[[files]]
+file = "mods/crashpatch.pw.toml"
+hash = "4f84f47645ec6165b70b438dc0a8ab4664bbc282361d28a17c47509bdba3d48e"
+metafile = true
+
+[[files]]
+file = "mods/custom-block-highlight.pw.toml"
+hash = "50b39aec4ab642e956e2f2559b474886280c5ee52adbcbdc4cdc3d7bd5a58b6a"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "475aee3d954645ff83abc5dc3211da56e3cfda9d8c8bc32b069913d154e0d9bd"
+metafile = true
+
+[[files]]
+file = "mods/fullbright.pw.toml"
+hash = "125864fbde4ebcfb88ac036bc947491022783f2f68fac10cd25b17c1d8003611"
+metafile = true
+
+[[files]]
+file = "mods/hitbox.pw.toml"
+hash = "bd5158c4009e94dc99eac8e907e66c22ca6d9ceec5dd79cb70ffdd1ce653d54b"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "d56c3df79f8413a07ae66c3a1e0cf1dff04217f78a678e51a425d900268c65f3"
+metafile = true
+
+[[files]]
+file = "mods/osl.pw.toml"
+hash = "9c01549b68bf96e100f44d07022afe70f8a0e09ac67430d0695c188a0ac49ef9"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "dd895db2dd55db4687e70076d3888dbebd18b258fb18dc376653c5bdfe9dc7ec"
+metafile = true
+
+[[files]]
+file = "mods/polysprint.pw.toml"
+hash = "0a62ca082b0d8c93b0cd17df696d97cfa581f1644eb5714931df8ce241d3f333"
+metafile = true
+
+[[files]]
+file = "mods/pylon.pw.toml"
+hash = "a47e00cf91bcc5c561de3fba55081aca19d9c1db4561fe3581fa09090ce35152"
+metafile = true
+
+[[files]]
+file = "mods/smartsearch.pw.toml"
+hash = "b5d2e41ed66738422ec3e5b81155b53530114dbcd768685130c59469dc73305b"
+metafile = true
+
+[[files]]
+file = "mods/soundtweaks.pw.toml"
+hash = "61c5470b5ec9054f0f23ef03396cedff181f0e035e916d2e807d8835238eb445"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "f7e7b9258147726dd58e45218762a835e7d8310d27c908550b864f0ede395566"
+metafile = true

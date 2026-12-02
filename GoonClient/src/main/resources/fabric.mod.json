@@ -1,0 +1,37 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${mod_version}",
+    "name": "${mod_name}",
+    "icon": "icon.png",
+    "description": "${mod_description}",
+    "authors": [
+        "Goon Client"
+    ],
+    "contact": {
+        "homepage": "https://goonnation.xyz",
+        "sources": "https://github.com/SynthetixCrypto/goon-menu",
+        "issues": "https://github.com/SynthetixCrypto/goon-client/issues"
+    },
+    "license": "GPL-3.0",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "dev.goonclient.menu.GoonMenuEntrypoint"
+        ]
+    },
+    "mixins": [
+        "mixins.${mod_id}.json"
+    ],
+    "depends": {
+        "minecraft": "${minor_mc_version}",
+        "fabricloader": ">=0.16.0",
+        "java": ">=21",
+        "fabric-language-kotlin": ">=1.14.1",
+        "goonconfigv1": ">=${goonconfig_version}",
+        "gooncompose": ">=1.0.0"
+    },
+    "breaks": {
+        "goonplus": "*"
+    }
+}

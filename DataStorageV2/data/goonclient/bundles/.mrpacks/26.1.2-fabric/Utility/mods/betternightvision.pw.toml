@@ -1,0 +1,17 @@
+id = "CaQ3SZNi"
+enabled = true
+hidden = false
+name = "Better Night Vision"
+filename = "betternightvision-1.0.7+26.1-fabric.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/CaQ3SZNi/versions/7cotWR5F/betternightvision-1.0.7%2B26.1-fabric.jar"
+hash-format = "sha512"
+hash = "fa375c33c2b9ff3853469c196b4d7f0f654d94db166b98e283d8839f0457c291517d8c72f3f517284c0a1bba13bfee5f2fbf8e2faca38b546eaaac2380bb8c4e"
+
+[update]
+[update.modrinth]
+mod-id = "CaQ3SZNi"
+version = "7cotWR5F"

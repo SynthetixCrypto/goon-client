@@ -1,0 +1,12 @@
+{
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "package": "org.goonclient.fullbright.mixins",
+  "injectors": {
+    "maxShiftBy": 5
+  },
+  "client": [
+    "LightTextureMixin"
+  ],
+  "verbose": true
+}

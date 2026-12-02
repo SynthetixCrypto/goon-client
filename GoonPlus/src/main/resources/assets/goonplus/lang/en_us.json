@@ -1,0 +1,20 @@
+{
+  "goonplus.hostWorld": "Host World",
+  "goonplus.mainmenu.switchToGoonClient": "GoonClient Menu",
+  "goonplus.mainmenu.goonClientUnavailable": "The GoonClient Menu couldn't start. Restart the game to try again; the reason is in latest.log.",
+  "goonplus.featured.sponsored": "Sponsored",
+  "goonplus.featured.restore": "Restore",
+  "goonplus.reconnect": "Reconnect",
+  "goonplus.serverFolder": "Folder",
+  "goonplus.serverFolder.hint": "Folder (optional)",
+  "goonplus.serverFolder.pick": "Pick an existing folder",
+  "goonplus.serverSort": "Sort: %s",
+  "goonplus.serverSort.custom": "Custom",
+  "goonplus.mmc.debugifyNote": "GoonClient/GoonPlus note: we automatically disable the bannable features from Debugify, so you can keep playing safely.",
+  "goonplus.session.refresh": "Refresh Session",
+  "goonplus.session.refreshing": "Refreshing session...",
+  "goonplus.session.reconnecting": "Reconnecting...",
+  "goonplus.session.refreshFailed": "Refresh failed - click to retry",
+  "goonplus.page.wardrobe": "Wardrobe",
+  "goonplus.sodium.options.view_bobbing.tooltip": "If enabled, the player's view will sway and bob when moving around. Players who experience motion sickness while playing may benefit from disabling this."
+}

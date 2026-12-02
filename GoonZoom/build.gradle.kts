@@ -1,0 +1,63 @@
+import net.ltgt.gradle.errorprone.errorprone
+
+plugins {
+    id("net.fabricmc.fabric-loom-remap") version("1.19.+")
+    id("ploceus") version("1.19.+")
+    id("net.ltgt.errorprone") version("5.1.1")
+}
+
+group = "org.goonclient"
+version = "mod_version"()
+
+ploceus {
+    setIntermediaryGeneration(2)
+}
+
+java.toolchain {
+    languageVersion = JavaLanguageVersion.of(25)
+}
+
+configurations.configureEach {
+    exclude(group = "org.lwjgl.lwjgl")
+}
+
+repositories {
+    mavenLocal()
+    maven("https://repo.polyfrost.org/releases")
+    maven("https://maven.cloverclient.com/releases")
+    google()
+}
+
+dependencies {
+    minecraft("com.mojang:minecraft:${"minecraft_version"()}")
+
+    mappings(ploceus!!.featherMappings("feather_version"()))
+
+    modImplementation("net.fabricmc:fabric-loader:${"fabric_version"()}")
+    ploceus.dependOsl("osl_version"())
+
+    modImplementation("org.goonclient.goonconfig:${"minecraft_version"()}-ornithe:${"goonconfig_version"()}")
+
+    errorprone("com.google.errorprone:error_prone_core:${"errorprone_version"()}")
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.errorprone {
+        disableAllChecks = true
+        error("UnnecessarilyFullyQualified")
+    }
+}
+
+tasks.processResources {
+    val v = project.version
+    val oc = "goonconfig_version"()
+    inputs.property("version", v)
+    inputs.property("goonconfigVersion", oc)
+
+    filesMatching("fabric.mod.json") {
+        expand("version" to v, "goonconfig_version" to oc)
+    }
+}
+
+operator fun String.invoke() = rootProject.providers.gradleProperty(this).orNull
+    ?: error("Property $this not found")

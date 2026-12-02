@@ -1,0 +1,18 @@
+{
+    "required": false,
+    "compatibilityLevel": "${java_level}",
+    "minVersion": "0.8",
+    "package": "org.goonclient.compose.minecraft.mixin",
+    "plugin": "org.goonclient.compose.minecraft.GoonComposeOptionalMixinPlugin",
+    "mixinextras": {
+        "minVersion": "0.5.0"
+    },
+    "injectors": {
+        "defaultRequire": 0
+    },
+    "client": [
+        "host.Mixin_HudDrawCounter",
+        "render.Mixin_PreviewNameTag",
+        "screen.Mixin_ScreenGuard"
+    ]
+}

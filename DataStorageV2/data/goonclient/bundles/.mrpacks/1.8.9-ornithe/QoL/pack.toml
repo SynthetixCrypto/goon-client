@@ -1,0 +1,22 @@
+name = "Goon Client 1.8.9 Ornithe [QoL]"
+author = "Goon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "QoL"
+id = "qol-1.8.9-ornithe"
+update-url = "oneclient/generated/qol-1.8.9-ornithe.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "746d406da3d3c8d8ce1a393efc24787deac4c1a378e4dec80a60061d73591502"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.8.9"
+
+[options]
+acceptable-game-versions = []

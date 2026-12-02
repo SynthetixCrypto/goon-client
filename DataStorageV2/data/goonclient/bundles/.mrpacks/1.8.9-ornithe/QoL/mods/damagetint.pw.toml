@@ -1,0 +1,16 @@
+id = "6zatK8W5"
+enabled = true
+hidden = false
+name = "DamageTint"
+filename = "damagetint-3.7.4+1.8.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6zatK8W5/versions/OMa1HJkF/damagetint-3.7.4%2B1.8.9.jar"
+hash-format = "sha512"
+hash = "e9077cac1b7b329256baebed23bfdb8fc3ef7383122329b2cee599bdcb666adce35aa4f0e32901dd269652eae9b48162b080783704dd4238138eb37e5375e754"
+
+[update]
+[update.modrinth]
+mod-id = "6zatK8W5"
+version = "OMa1HJkF"

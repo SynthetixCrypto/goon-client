@@ -1,0 +1,258 @@
+@file:OptIn(ExperimentalGoonConfigUiApi::class)
+
+package org.goonclient.evergreenhud.client.hud.direction
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
+import org.goonclient.compose.composables.NodeBox
+import org.goonclient.compose.composables.NodeCanvas
+import org.goonclient.compose.composables.NodeMcText
+import org.goonclient.compose.composables.NodeText
+import org.goonclient.compose.composables.GoonModifier
+import org.goonclient.compose.composables.absoluteAt
+import org.goonclient.compose.composables.align
+import org.goonclient.compose.composables.clip
+import org.goonclient.compose.composables.size
+import org.goonclient.compose.layout.GoonAlign
+import org.goonclient.compose.render.GoonColor
+import org.goonclient.evergreenhud.client.utils.Facing
+import org.goonclient.evergreenhud.client.utils.applyCase
+import org.goonclient.evergreenhud.client.utils.cameraYaw
+import org.goonclient.goonconfig.api.config.v1.copy
+import org.goonclient.goonconfig.api.config.v1.annotations.Color
+import org.goonclient.goonconfig.api.config.v1.annotations.Slider
+import org.goonclient.goonconfig.api.config.v1.annotations.Switch
+import org.goonclient.goonconfig.api.hud.v1.Font
+import org.goonclient.goonconfig.api.hud.v1.Hud
+import org.goonclient.goonconfig.api.ui.v1.ExperimentalGoonConfigUiApi
+import org.goonclient.goonconfig.api.platform.v1.Platform
+import kotlin.math.abs
+import kotlin.math.roundToInt
+
+private const val FONT = 8f
+
+private const val LINE = 10f
+
+private const val LABEL = 24f
+
+private const val TICK_INTERVAL = 15
+
+private const val TICK_STRIP = 0.3f
+
+private const val MINOR_TICK = 0.5f
+
+private const val FADE_START = 0.55f
+
+private const val PREVIEW_BEARING = 22.5f
+
+private const val BEARING_STEP_PIXELS = 0.5f
+
+private const val DEFAULT_WIDTH = 140f
+
+private const val DEFAULT_HEIGHT = 24f
+
+class DirectionHud : Hud(
+    id = "direction.json",
+    title = "Direction",
+    category = Category.PLAYER,
+) {
+    @Slider(
+        title = "Field of View",
+        description = "How many degrees of the compass are visible at once. Lower values scroll faster.",
+        min = 45F, max = 270F, step = 5F
+    )
+    var span = 120f
+
+    @Switch(title = "Show Intercardinals", description = "Show NE, SE, SW and NW alongside N, E, S and W.")
+    var showIntercardinals = true
+
+    @Switch(title = "Show Ticks")
+    var showTicks = true
+
+    @Switch(title = "Show Heading", description = "Show the exact bearing in degrees above the compass.")
+    var showHeading = false
+
+    @Switch(title = "Fade Edges", description = "Fade labels out as they reach the edge of the compass.")
+    var fadeEdges = true
+
+    @Color(title = "Marker Color")
+    var markerColor = GoonColor(0xFFFF5555.toInt())
+
+    @Color(title = "Tick Color")
+    var tickColor = GoonColor(0xFFAAAAAA.toInt())
+
+    private data class View(
+        val bearing: Float,
+        val heading: Int,
+        val span: Float,
+        val showIntercardinals: Boolean,
+        val showTicks: Boolean,
+        val showHeading: Boolean,
+        val fadeEdges: Boolean,
+    )
+
+    private var view = mutableStateOf(viewOf(PREVIEW_BEARING, PREVIEW_BEARING))
+
+    private var _staticW = mutableStateOf(DEFAULT_WIDTH)
+    override var staticW: Float get() = _staticW.value; set(v) { _staticW.value = v }
+
+    private var _staticH = mutableStateOf(DEFAULT_HEIGHT)
+    override var staticH: Float get() = _staticH.value; set(v) { _staticH.value = v }
+
+    override fun setup() {
+        super.setup()
+        staticWidth = true
+        tree?.getProp("staticW")?.addMetadata("default", DEFAULT_WIDTH)
+        tree?.getProp("staticH")?.addMetadata("default", DEFAULT_HEIGHT)
+    }
+
+    private val compassWidth: Float get() = if (staticWidth) scaledWidth else DEFAULT_WIDTH
+
+    private val compassHeight: Float get() = if (staticWidth) scaledHeight else DEFAULT_HEIGHT
+
+    override fun minimumSize(): Pair<Float, Float> = 32f to 12f
+
+    override fun defaultPosition(): Pair<Float, Float> = 0f to 0f
+
+    override fun canMergeBackground(): Boolean = true
+
+    override fun update(): Boolean {
+        val current = view.value
+        val yaw = if (isReal) cameraYaw else null
+        val exact = if (yaw != null) Facing.bearingOf(yaw) else current.bearing
+        val bearing = if (yaw != null) snapBearing(exact) else current.bearing
+        val heading = if (showHeading) exact.roundToInt() % 360 else 0
+        if (
+            bearing.compareTo(current.bearing) == 0 && heading == current.heading && span.compareTo(current.span) == 0 &&
+            showIntercardinals == current.showIntercardinals && showTicks == current.showTicks &&
+            showHeading == current.showHeading && fadeEdges == current.fadeEdges
+        ) return false
+        view.value = View(bearing, heading, span, showIntercardinals, showTicks, showHeading, fadeEdges)
+        return true
+    }
+
+    private fun viewOf(bearing: Float, exactBearing: Float): View = View(
+        bearing,
+        if (showHeading) exactBearing.roundToInt() % 360 else 0,
+        span,
+        showIntercardinals,
+        showTicks,
+        showHeading,
+        fadeEdges,
+    )
+
+    private fun snapBearing(bearing: Float): Float {
+        val screenWidth = (compassWidth * effectiveScale * Platform.compatibility().options().guiScale).coerceAtLeast(1f)
+        val step = BEARING_STEP_PIXELS * span / screenWidth
+        return (bearing / step).roundToInt() * step
+    }
+
+
+    @Composable
+    override fun Content() {
+        val modifier = hudBackground(GoonModifier.size(compassWidth, compassHeight))
+        NodeBox(modifier = modifier.clip(bgRadius)) {
+            Compass(view.value)
+        }
+    }
+
+    @Composable
+    private fun Compass(view: View) {
+        val bearing = view.bearing
+        val width = compassWidth
+        val fg = textGoonColor
+
+        val headingHeight = if (view.showHeading) LINE * textScale else 0f
+        val ribbonHeight = compassHeight - headingHeight
+        val tickStrip = if (view.showTicks) ribbonHeight * TICK_STRIP else 0f
+
+        if (view.showHeading) {
+            Label("${view.heading}°", fg, width, headingHeight, 0f, 0f)
+        }
+
+        Ticks(view, width, ribbonHeight, headingHeight, tickStrip)
+
+        val centreX = width / 2f
+        val pixelsPerDegree = width / view.span
+        val halfSpan = view.span / 2f
+        val labelWidth = LABEL * textScale
+
+        for (facing in Facing.entries) {
+            if (!view.showIntercardinals && !facing.isCardinal) continue
+
+            val delta = Facing.wrapDegrees(facing.bearing - bearing)
+            if (abs(delta) > halfSpan) continue
+
+            Label(
+                raw = facing.abbreviated,
+                color = fg.faded(delta, halfSpan, view.fadeEdges),
+                width = labelWidth,
+                height = ribbonHeight - tickStrip,
+                x = centreX + delta * pixelsPerDegree - labelWidth / 2f,
+                y = headingHeight,
+            )
+        }
+    }
+
+    @Composable
+    private fun Ticks(view: View, width: Float, height: Float, top: Float, tickStrip: Float) {
+        NodeCanvas(GoonModifier.size(width, height).absoluteAt(0f, top)) { x, y, w, h ->
+            val centreX = x + w / 2f
+            val bottom = y + h
+            val halfSpan = view.span / 2f
+            val pixelsPerDegree = w / view.span
+
+            if (view.showTicks) {
+                var heading = 0
+                while (heading < 360) {
+                    val delta = Facing.wrapDegrees(heading - view.bearing)
+                    if (abs(delta) <= halfSpan) {
+                        val tickHeight = if (heading % 45 == 0) tickStrip else tickStrip * MINOR_TICK
+                        val tickX = centreX + delta * pixelsPerDegree
+                        line(tickX, bottom - tickHeight, tickX, bottom, tickColor.faded(delta, halfSpan, view.fadeEdges), 1f)
+                    }
+                    heading += TICK_INTERVAL
+                }
+            }
+
+            line(centreX, y, centreX, bottom, markerColor, 1f)
+        }
+    }
+
+    @Composable
+    private fun Label(raw: String, color: GoonColor, width: Float, height: Float, x: Float, y: Float) {
+        val text = applyCase(raw)
+        NodeBox(modifier = GoonModifier.size(width, height).absoluteAt(x, y)) {
+            if (font == Font.Minecraft) {
+                NodeMcText(
+                    text,
+                    color = color,
+                    shadow = showShadow,
+                    scale = textScale,
+                    modifier = GoonModifier.align(GoonAlign.Center),
+                )
+            } else {
+                NodeText(
+                    text,
+                    color = color,
+                    fontSize = FONT * textScale,
+                    font = getPoppinsFontName(),
+                    shadow = showShadow,
+                    shadowColor = shadowGoonColor,
+                    shadowOffset = shadowOffsetX,
+                    modifier = GoonModifier.align(GoonAlign.Center),
+                )
+            }
+        }
+    }
+
+    private fun GoonColor.faded(delta: Float, halfSpan: Float, fadeEdges: Boolean): GoonColor {
+        if (!fadeEdges || halfSpan <= 0f) return this
+        val distance = abs(delta) / halfSpan
+        if (distance <= FADE_START) return this
+
+        val factor = 1f - (distance - FADE_START) / (1f - FADE_START)
+        val alpha = (((rawArgb ushr 24) and 0xFF) * factor).roundToInt().coerceIn(0, 255)
+        return GoonColor((rawArgb and 0x00FFFFFF) or (alpha shl 24), chroma, chromaSpeed)
+    }
+}

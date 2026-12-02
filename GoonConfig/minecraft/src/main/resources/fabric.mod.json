@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "goonconfig",
+  "provides": [
+    "goonconfigv1",
+    "goonconfigbootstrap"
+  ],
+  "name": "Goon Config",
+  "version": "${mod_version}",
+  "description": "Access all your mod settings in one place, with a sleek and intuitive interface.",
+  "authors": [
+    "Goon Client"
+  ],
+  "contact": {
+    "homepage": "https://goonnation.xyz",
+    "sources": "https://github.com/SynthetixCrypto/goon-config",
+    "issues": "https://github.com/SynthetixCrypto/goon-client/issues"
+  },
+  "icon": "goonconfig-icon.png",
+  "license": "GPL-3.0",
+  "environment": "client",
+  "accessWidener": "goonconfigv1.classtweaker",
+  "mixins": [
+    "mixins.goonconfigv1.init.json",
+    "mixins.goonconfigv1.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "org.goonclient.goonconfig.internal.GoonConfig"
+    ],
+    "modmenu": [
+      {
+        "adapter": "kotlin",
+        "value": "org.goonclient.goonconfig.internal.compat.ModMenuEntrypoint"
+      }
+    ],
+    "preLaunch": [
+      "org.goonclient.goonconfig.internal.GoonConfigPreLaunch"
+    ]
+  },
+  "depends": "${deps}",
+  "breaks": {
+    "autotext": "<0.1.1",
+    "chattweaks": "<1.2.3",
+    "crashpatch": "<2.3.0",
+    "evergreenhud": "<3.10.0",
+    "hotwire": "<0.9.6.3-beta",
+    "hybedwars": "<1.2.1",
+    "legacyskyblock": "<2.10.1",
+    "noteable": "<3.1.0",
+    "polydium": "<1.2.0",
+    "goonplus": "<2.3.0",
+    "screencapper": "<2.2.0",
+    "vanillahud": "<3.5.11"
+  }
+}

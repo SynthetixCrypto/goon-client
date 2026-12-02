@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "goonzoom",
+  "name": "GoonZoom",
+  "version": "${version}",
+  "environment": "client",
+  "description": "zoom",
+  "authors": [
+    "Polyfrost"
+  ],
+  "contact": {
+    "issues": "https://github.com/Polyfrost/PolyZoom/issues",
+    "sources": "https://github.com/Polyfrost/PolyZoom"
+  },
+  "entrypoints": {
+    "client": [
+      "org.goonclient.goonzoom.GoonZoom"
+    ]
+  },
+  "license": "GPL-3.0-or-later",
+  "mixins": [
+    "goonzoom.mixins.json"
+  ],
+  "depends": {
+    "goonconfigv1": ">=${goonconfig_version}"
+  }
+}

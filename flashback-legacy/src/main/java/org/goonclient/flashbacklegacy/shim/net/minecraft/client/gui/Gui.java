@@ -1,0 +1,44 @@
+package org.goonclient.flashbacklegacy.shim.net.minecraft.client.gui;
+
+import com.moulberry.flashback.screen.RecoverRecordingsScreen;
+import com.moulberry.flashback.screen.SaveReplayScreen;
+import net.minecraft.client.Minecraft;
+import org.goonclient.flashbacklegacy.FlashbackLegacy;
+import org.goonclient.flashbacklegacy.screen.LegacyAlertScreen;
+import org.goonclient.flashbacklegacy.screen.LegacyRecoverRecordingsScreen;
+import org.goonclient.flashbacklegacy.screen.LegacySaveReplayScreen;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.client.gui.components.toasts.ToastManager;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.client.gui.screens.AlertScreen;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.client.gui.screens.Overlay;
+import org.goonclient.flashbacklegacy.shim.net.minecraft.client.gui.screens.Screen;
+
+public class Gui {
+    private final Hud hud = new Hud();
+
+    public Hud get$hud() {
+        return hud;
+    }
+
+    public Screen screen() {
+        return Minecraft.getInstance().screen == null ? null : Screen.VANILLA;
+    }
+
+    public void setScreen(Screen screen) {
+        if (screen == null || screen == Screen.VANILLA) return;
+        var mc = Minecraft.getInstance();
+        switch (screen) {
+            case SaveReplayScreen save -> mc.openScreen(new LegacySaveReplayScreen(mc.screen, save));
+            case RecoverRecordingsScreen recover -> mc.openScreen(new LegacyRecoverRecordingsScreen(mc.screen, recover));
+            case AlertScreen alert -> mc.openScreen(new LegacyAlertScreen(mc.screen, alert));
+            default -> FlashbackLegacy.LOGGER.warn("Flashback tried to open {}, which isn't ported yet", screen.getClass().getName());
+        }
+    }
+
+    public ToastManager toastManager() {
+        return null;
+    }
+
+    public Overlay overlay() {
+        return null;
+    }
+}

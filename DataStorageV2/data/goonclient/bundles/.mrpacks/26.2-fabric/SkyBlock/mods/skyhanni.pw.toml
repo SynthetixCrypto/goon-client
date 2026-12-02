@@ -1,0 +1,17 @@
+id = "byNkmv5G"
+enabled = true
+hidden = false
+name = "SkyHanni for Hypixel SkyBlock"
+filename = "SkyHanni-9.5.0-mc26.2.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/byNkmv5G/versions/N4SneavR/SkyHanni-9.5.0-mc26.2.jar"
+hash-format = "sha512"
+hash = "1a4a87adcc0050b992b74f0218681040f9771b243daf517871b72f6259e239007b000b8d86bf473217be1864653b9adf0168c04861443d621b01db78e5f1214d"
+
+[update]
+[update.modrinth]
+mod-id = "byNkmv5G"
+version = "N4SneavR"

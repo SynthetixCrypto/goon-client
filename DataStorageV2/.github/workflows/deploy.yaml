@@ -1,0 +1,116 @@
+name: "Deploy"
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - data/**
+      - scripts/**
+  # Update Bundles pushes with GITHUB_TOKEN, which cannot trigger the push
+  # event above, so chain off its completion instead.
+  workflow_run:
+    workflows: ["Update Bundles"]
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Boots every generated modpack in a real game first; a bundle that fails to
+  # start (missing dependency, wrong Minecraft version, crash) blocks the deploy.
+  RunMcLocally:
+    name: Run MC locally
+    uses: ./.github/workflows/run-mc-locally.yaml
+    secrets: inherit
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion != 'cancelled'
+
+  build:
+    name: Generate bundles and build site
+    needs: RunMcLocally
+    runs-on: ubuntu-latest
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: "pnpm"
+
+      - name: Install node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Check bundles
+        run: pnpm check
+
+      - name: Cache packwiz downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/packwiz
+          key: packwiz-cache-${{ hashFiles('data/**/*.pw.toml') }}
+          restore-keys: packwiz-cache-
+
+      - name: Cache upstream packwiz
+        uses: actions/cache@v4
+        with:
+          path: scripts/packwiz-upstream
+          key: packwiz-upstream-${{ hashFiles('scripts/setup-packwiz.sh', 'scripts/generate-modrinth-packs.sh') }}
+
+      - name: Generate bundles
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          chmod +x ./scripts/*.sh
+          ./scripts/generate-bundles.sh
+          ./scripts/generate-modrinth-packs.sh
+
+      - name: Generate nightly bundles
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./scripts/generate-nightly.sh
+
+      - name: Generate mod index
+        run: node ./scripts/generate-mods-json.js
+
+      - name: Build site
+        run: ./scripts/build-site.sh
+
+      - name: Generate Prism Launcher instance
+        continue-on-error: true
+        run: node ./scripts/generate-multimc-instance.js _site/goonclient/bundles/generated/goonclient-1.8.9-ornithe-multimc.zip
+
+      - name: Report site size
+        run: du -sh _site
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

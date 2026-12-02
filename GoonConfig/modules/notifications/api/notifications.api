@@ -1,0 +1,246 @@
+public final class org/goonclient/goonconfig/api/notifications/v1/ComposableSingletons$NotificationToastsKt {
+	public static final field INSTANCE Lorg/goonclient/goonconfig/api/notifications/v1/ComposableSingletons$NotificationToastsKt;
+	public fun <init> ()V
+	public final fun getLambda$-1249880646$notifications ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$-719181133$notifications ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/ComposableSingletons$NotificationsRendererKt {
+	public static final field INSTANCE Lorg/goonclient/goonconfig/api/notifications/v1/ComposableSingletons$NotificationsRendererKt;
+	public fun <init> ()V
+	public final fun getLambda$-570072444$notifications ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/Notification : org/goonclient/goonconfig/api/notifications/v1/NotificationHandle {
+	public static final field $stable I
+	public static final field Companion Lorg/goonclient/goonconfig/api/notifications/v1/Notification$Companion;
+	public static final field DEFAULT_DURATION F
+	public static final field DEFAULT_DURATION_MILLIS J
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;F)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;J)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZ)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;Ljava/lang/Runnable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;F)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun dismiss ()V
+	public final fun getActions ()Ljava/util/List;
+	public final fun getCreatedAt ()J
+	public final fun getDuration ()F
+	public final fun getDurationMillis ()J
+	public final fun getIcon ()Lorg/goonclient/compose/render/GoonBitmap;
+	public final synthetic fun getIcon ()Lorg/jetbrains/skia/Image;
+	public final fun getIconName ()Ljava/lang/String;
+	public final fun getId ()J
+	public final fun getMessage ()Ljava/lang/String;
+	public final fun getOnClick ()Ljava/lang/Runnable;
+	public final fun getOnDismiss ()Ljava/lang/Runnable;
+	public final fun getPersistent ()Z
+	public final fun getProgress ()Ljava/util/concurrent/Callable;
+	public final fun getRead ()Z
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getType ()Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public final fun progressOrNull ()Ljava/lang/Float;
+	public fun update (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Ljava/lang/Float;)V
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/Notification$Companion {
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/NotificationAction {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/String;Z)V
+	public fun <init> (Ljava/lang/String;ZLjava/lang/Runnable;)V
+	public synthetic fun <init> (Ljava/lang/String;ZLjava/lang/Runnable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;ZZ)V
+	public fun <init> (Ljava/lang/String;ZZZ)V
+	public fun <init> (Ljava/lang/String;ZZZLjava/lang/Runnable;)V
+	public synthetic fun <init> (Ljava/lang/String;ZZZLjava/lang/Runnable;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getDismissOnClick ()Z
+	public final fun getEnabled ()Z
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getOnClick ()Ljava/lang/Runnable;
+	public final fun getPrimary ()Z
+}
+
+public abstract interface class org/goonclient/goonconfig/api/notifications/v1/NotificationHandle {
+	public abstract fun dismiss ()V
+	public abstract fun update (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Ljava/lang/Float;)V
+	public static synthetic fun update$default (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationHandle;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Ljava/lang/Float;ILjava/lang/Object;)V
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/NotificationHandle$DefaultImpls {
+	public static synthetic fun update$default (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationHandle;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Ljava/lang/Float;ILjava/lang/Object;)V
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/NotificationTheme {
+	public static final field $stable I
+	public static final field INSTANCE Lorg/goonclient/goonconfig/api/notifications/v1/NotificationTheme;
+	public final fun accentFor (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)Lorg/goonclient/compose/render/GoonColor;
+	public final fun actionFillFor (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)Lorg/goonclient/compose/render/GoonColor;
+	public final fun getAccent ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getActionPrimaryText ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getActionSubtleText ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getBackground ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getBorder ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getDisabledAlpha ()F
+	public final fun getError ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getFontBody ()Ljava/lang/String;
+	public final fun getFontTitle ()Ljava/lang/String;
+	public final fun getIconFolder ()Ljava/lang/String;
+	public final fun getInfo ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getOnError ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getOnInfo ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getOnSuccess ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getOnWarning ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getProgressTrack ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getRadiusButton ()F
+	public final fun getRadiusCard ()F
+	public final fun getRadiusProgress ()F
+	public final fun getSubtleButton ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getSuccess ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getTextPrimary ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getTextSecondary ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun getWarning ()Lorg/goonclient/compose/render/GoonColor;
+	public final fun onActionFillFor (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)Lorg/goonclient/compose/render/GoonColor;
+	public final fun progressTrackColor ()Lorg/goonclient/compose/render/GoonColor;
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/NotificationToastsKt {
+	public static final fun NotificationToasts (Landroidx/compose/runtime/Composer;I)V
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/NotificationType : java/lang/Enum {
+	public static final field ERROR Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public static final field INFO Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public static final field PROGRESS Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public static final field SUCCESS Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public static final field WARNING Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public final fun getAccent ()Lorg/goonclient/compose/render/GoonColor;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getIconName ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+	public static fun values ()[Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/Notifications {
+	public static final field $stable I
+	public static final field INSTANCE Lorg/goonclient/goonconfig/api/notifications/v1/Notifications;
+	public static final fun builder (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public static final fun clearAll ()V
+	public static final fun dismiss (Lorg/goonclient/goonconfig/api/notifications/v1/Notification;)V
+	public static final fun error (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun error (Ljava/lang/String;Ljava/lang/String;F)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun error (Ljava/lang/String;Ljava/lang/String;J)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun error$default (Ljava/lang/String;Ljava/lang/String;FILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun error$default (Ljava/lang/String;Ljava/lang/String;JILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun icon (Ljava/lang/String;)Lorg/goonclient/compose/render/GoonBitmap;
+	public static final synthetic fun icon (Ljava/lang/String;)Lorg/jetbrains/skia/Image;
+	public static final fun icon (Ljava/lang/String;I)Lorg/goonclient/compose/render/GoonBitmap;
+	public static final synthetic fun icon (Ljava/lang/String;I)Lorg/jetbrains/skia/Image;
+	public static synthetic fun icon$default (Ljava/lang/String;IILjava/lang/Object;)Lorg/goonclient/compose/render/GoonBitmap;
+	public static synthetic fun icon$default (Ljava/lang/String;IILjava/lang/Object;)Lorg/jetbrains/skia/Image;
+	public static final fun info (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun info (Ljava/lang/String;Ljava/lang/String;F)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun info (Ljava/lang/String;Ljava/lang/String;J)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun info$default (Ljava/lang/String;Ljava/lang/String;FILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun info$default (Ljava/lang/String;Ljava/lang/String;JILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun progress (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun progress (Ljava/lang/String;Ljava/lang/String;Ljava/util/concurrent/Callable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;F)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;Ljava/util/List;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;J)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZ)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;F)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun send (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;Ljava/util/List;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun send$default (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;Ljava/util/List;ILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun send$default (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;Ljava/lang/Runnable;ILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun send$default (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/jetbrains/skia/Image;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;Ljava/util/List;ILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;J)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZ)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendOnce (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun sendOnce$default (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;Ljava/lang/String;JZLjava/util/concurrent/Callable;Ljava/util/List;Ljava/lang/Runnable;Ljava/lang/Runnable;ILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun sendWithFloatDuration (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;Ljava/util/List;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun sendWithFloatDuration$default (Ljava/lang/String;Ljava/lang/String;Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;Lorg/goonclient/compose/render/GoonBitmap;FLjava/util/concurrent/Callable;Ljava/lang/Runnable;Ljava/util/List;ILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun success (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun success (Ljava/lang/String;Ljava/lang/String;F)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun success (Ljava/lang/String;Ljava/lang/String;J)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final synthetic fun success$default (Ljava/lang/String;Ljava/lang/String;FILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun success$default (Ljava/lang/String;Ljava/lang/String;JILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun warning (Ljava/lang/String;Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static final fun warning (Ljava/lang/String;Ljava/lang/String;J)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public static synthetic fun warning$default (Ljava/lang/String;Ljava/lang/String;JILjava/lang/Object;)Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/Notifications$Builder {
+	public static final field $stable I
+	public final fun action (Ljava/lang/String;Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun action (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationAction;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun duration (F)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun duration (J)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun icon (Ljava/lang/String;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun icon (Lorg/goonclient/compose/render/GoonBitmap;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final synthetic fun icon (Lorg/jetbrains/skia/Image;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun onClick (Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun onDismiss (Ljava/lang/Runnable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun persistent ()Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun persistent (Z)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun progress (Ljava/util/concurrent/Callable;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+	public final fun send ()Lorg/goonclient/goonconfig/api/notifications/v1/Notification;
+	public final fun type (Lorg/goonclient/goonconfig/api/notifications/v1/NotificationType;)Lorg/goonclient/goonconfig/api/notifications/v1/Notifications$Builder;
+}
+
+public final class org/goonclient/goonconfig/api/notifications/v1/NotificationsManager {
+	public static final field $stable I
+	public static final field INSTANCE Lorg/goonclient/goonconfig/api/notifications/v1/NotificationsManager;
+	public final fun clearAll ()V
+	public final fun clearHistory ()V
+	public final fun dismiss (J)V
+	public final fun dismiss (Lorg/goonclient/goonconfig/api/notifications/v1/Notification;)V
+	public static final fun ensureInitialized ()V
+	public final fun getActive ()Ljava/util/List;
+	public final fun getCount ()I
+	public final fun getHistory ()Ljava/util/List;
+	public final fun getUnreadCount ()I
+	public final fun markAllRead ()V
+	public final fun push (Lorg/goonclient/goonconfig/api/notifications/v1/Notification;)V
+	public final fun remove (Lorg/goonclient/goonconfig/api/notifications/v1/Notification;)V
+	public final fun removeFromHistory (Lorg/goonclient/goonconfig/api/notifications/v1/Notification;)V
+}
+

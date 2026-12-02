@@ -1,0 +1,80 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "bfb95a5614a5fe47aa5a0ed490607e68d45b758d302c9d0d48ef3a94b9a77c56"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "e0fd001b2cf53be11ebe8e9c1bca4966a76fa0cfae79ebfa67304971a2261bf5"
+metafile = true
+
+[[files]]
+file = "mods/better-mount-hud.pw.toml"
+hash = "c1c814f665089ade85c178113547ea2476e98579541e7d43a92ee3862d40d0a1"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "acc1b27d535238365fc1c28ae97204dda7558f44be930d05825b8a270829652c"
+metafile = true
+
+[[files]]
+file = "mods/detail-armor-bar-reconstructed.pw.toml"
+hash = "c0d3dd1c729a30deea9c3c0bff71dad474996af6c7894f006cac532e9ad4cb9e"
+metafile = true
+
+[[files]]
+file = "mods/evergreenhud.pw.toml"
+hash = "032daaa0be1959aeb0e2782ea3920e002f89c1d46f80a6ecedcd99623814be9d"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "8d9a5f07451511bd881669e29ddc4b0aff6685b839e917b30504af360c3809f4"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "7a1770a8f979a3f114df98ec1223a4ce47c0dcdf1bb6a4847da87a1726734e39"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "8bc084d28ddba8e106e8f4f03c8266d64513c95b8563049bb97d9c211c126f1a"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "7bcf03a47ab6c9443eaba3f90adf82789ff5b05786e9c5ee586c8a061b7a4e4c"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "cb5398f5f7a0125cd9203f10e103c6cc1c9074c9cf3cfa315d0285c9f1755a86"
+metafile = true
+
+[[files]]
+file = "mods/ukulib.pw.toml"
+hash = "b60f186692a5a707fa3568fe4611e324ce4f4efc541f48118553dc19330fa159"
+metafile = true
+
+[[files]]
+file = "mods/ukus-armor-hud.pw.toml"
+hash = "379aa84a24a0fcea7527f92d02106445b767c51f3eb4e9463f45828f6e91fdac"
+metafile = true
+
+[[files]]
+file = "mods/vanillahud.pw.toml"
+hash = "01eb5e3e8172fdc491411fed6c25e1ebd465e775cd7cfa1b926d2c522cf7a80e"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "9e9d710fb408814b4b2d0b8abffa355470865cfdffe05d7c2590081bc5fa451b"
+metafile = true

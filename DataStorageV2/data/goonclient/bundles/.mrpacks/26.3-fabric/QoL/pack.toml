@@ -1,0 +1,22 @@
+name = "Goon Client 26.3 Fabric [QoL]"
+author = "Goon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "QoL"
+id = "qol-26.3-fabric"
+update-url = "oneclient/generated/qol-26.3-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e3550e75b71e411ed5afefb1c8b4a1c320f6a039d15698346f700d6f032b215f"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
+
+[options]
+acceptable-game-versions = []

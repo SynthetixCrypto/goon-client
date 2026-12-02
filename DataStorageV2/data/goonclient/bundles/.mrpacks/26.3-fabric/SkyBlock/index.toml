@@ -1,0 +1,80 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "28d3b9f56718f7e7e8f4e79304a848acdc32943612fd314e98ec55b9ddd1728f"
+
+[[files]]
+file = "mods/catharsis.pw.toml"
+hash = "32cc16b4c831a25df959b80384b8f67d61cbee9d8ad1cfd18f8f2248ad40a52c"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "948da655f964a4eb0a71c8cda6e1c3c06ea6bc72b31f7d2f0e48f238f3552d3e"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "379c274e8c51661e601956c62f391cca9bdb33556a4b15a5f6118d8d6606d0d7"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+metafile = true
+
+[[files]]
+file = "mods/hypixel-mod-api.pw.toml"
+hash = "47d946d80b3cf3c66d7b971ac4bdbc84a212a4c67f95745d159f4e57dc10ecfe"
+metafile = true
+
+[[files]]
+file = "mods/legacyskyblock.pw.toml"
+hash = "a83f722ced725e36f30a5eaaa8ee3cf446638f21e42e746ce727c98da7e2b86f"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "c6929860de05f99c287f9140b26987f4c8021935ca29553274a1ab80dbaaabd6"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "5b0c1032d443c7bb3a1288499aa88625ee28c1bb1dcab756ed60859a2db5920d"
+metafile = true
+
+[[files]]
+file = "mods/skyblock-item-list.pw.toml"
+hash = "676fe85833f18808aa101a50435f485a04ca4dd21737b0358bcbf1d0e2ea0674"
+metafile = true
+
+[[files]]
+file = "mods/skyblock-profile-viewer.pw.toml"
+hash = "1c00923ee553420d107b1b0a31bc737eee53e8a2fedd4f66f19cb0cae3a16274"
+metafile = true
+
+[[files]]
+file = "mods/skycubed.pw.toml"
+hash = "ee9ab60b3c9f00d23658f2deddb6b0a08d68d060963e359836aaf5a8a3524817"
+metafile = true
+
+[[files]]
+file = "mods/skyocean.pw.toml"
+hash = "fa6a8d7b44c23c09c5c768f2485becfed6069110c08e0cf5c94c56b7d2b84ec8"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "48ddd99ab99484fc168ac3786fb4ac874f934fc3ff80cde65a552f5b5c35e62f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/obe-x-hypixel-skyblock.pw.toml"
+hash = "bd600a6af78a7c3f31bf007e02fb42c634fe23b5e014f79676df8e077f9ce703"
+metafile = true
+
+[[files]]
+file = "resourcepacks/skyblock-dark-ui.pw.toml"
+hash = "0f5ca8d8c5fb949faafdf684d79abf146892bf78600f9ac1358f7fdb4944151d"
+metafile = true

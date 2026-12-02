@@ -1,0 +1,19 @@
+mod.id = "windowedfullscreen"
+mod.name = "WindowedFullscreen"
+mod.group = "org.goonclient"
+mod.version = "1.0.0-alpha.2"
+
+deps.fabric_loader = "0.19.5"
+deps.goonconfig = "1.9.5"
+deps.errorprone = "2.51.0"
+
+loomx.loom_version = "1.19-SNAPSHOT"
+
+publish.modrinth = ""
+publish.curseforge = ""
+
+["1.8.9"]
+mod.mc_compat = "1.8.9"
+mod.mc_releases = ["1.8.9"]
+feather_build = 2
+deps.osl = "0.21.1"

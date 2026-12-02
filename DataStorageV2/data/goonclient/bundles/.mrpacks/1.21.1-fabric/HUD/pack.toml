@@ -1,0 +1,19 @@
+name = "Goon Client 1.21.1 Fabric [HUD]"
+author = "Goon"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "HUD"
+id = "hud-1.21.1-fabric"
+update-url = "oneclient/generated/hud-1.21.1-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e28b76f5d73c59578625763ee5b3fd979c8f1e88946dd22e81c9af31880d102c"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

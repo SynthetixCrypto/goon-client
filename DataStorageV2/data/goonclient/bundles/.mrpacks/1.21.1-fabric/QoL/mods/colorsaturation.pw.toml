@@ -1,0 +1,17 @@
+id = "fLNnSWgM"
+enabled = true
+hidden = false
+name = "ColorSaturation"
+filename = "colorsaturation-1.3.4+1.21.1.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/fLNnSWgM/versions/FvSdfTc2/colorsaturation-1.3.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "be466df6cf50a7ed08a953c175cb1d3cb1808366067f2a449716131f76b747315e5eaef588c6b48ea2e9e15f8a4b0e89faaabca502964b9179ed82c05eab22fd"
+
+[update]
+[update.modrinth]
+mod-id = "fLNnSWgM"
+version = "FvSdfTc2"
