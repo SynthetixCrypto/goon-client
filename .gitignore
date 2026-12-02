@@ -40,3 +40,7 @@ desktop.ini
 
 # Proprietary Epic Online Services SDK binaries (not redistributable)
 GoonPlus/src/main/resources/natives/*EOSSDK*
+
+# Checked-in binaries the build needs
+!GoonLauncher/packages/goonclient_java/assets/java/JavaInfo.class
+!GoonConfigLoader/common/src/main/resources/assets/goonconfig-loader/ssl/*.jks

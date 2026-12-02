@@ -397,3 +397,6 @@ gradle-app.setting
 .classpath
 
 # End of https://www.toptal.com/developers/gitignore/api/java,gradle,forgegradle,kotlin,macos,intellij,intellij+all,eclipse,visualstudiocode
+
+# Bundled macOS media helper (needed at runtime)
+!src/main/resources/assets/evergreenhud/media/macos/*.zip
