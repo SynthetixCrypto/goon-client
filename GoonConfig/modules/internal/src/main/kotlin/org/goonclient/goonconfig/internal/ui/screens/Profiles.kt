@@ -63,6 +63,7 @@ import org.goonclient.goonconfig.api.platform.v1.Platform
 import org.goonclient.goonconfig.api.ui.v1.a11y.Motion
 import org.goonclient.goonconfig.api.ui.v1.api.TinyFdApi
 import org.goonclient.goonconfig.api.ui.v1.components.Card
+import org.goonclient.goonconfig.api.ui.v1.components.Chip
 import org.goonclient.goonconfig.api.ui.v1.components.Confirm
 import org.goonclient.goonconfig.api.ui.v1.components.ControlSize
 import org.goonclient.goonconfig.api.ui.v1.components.ControlStyle
@@ -89,6 +90,7 @@ import org.goonclient.goonconfig.api.ui.v1.components.contextMenu
 import org.goonclient.goonconfig.api.ui.v1.components.goonConfigClickable
 import org.goonclient.goonconfig.api.ui.v1.components.hiddenUntilHover
 import org.goonclient.goonconfig.api.ui.v1.keybind.GoonConfigKeybind
+import org.goonclient.goonconfig.internal.ui.api.ProfilePreset
 import org.goonclient.goonconfig.internal.ui.api.settings.KeybindOptionData
 import org.goonclient.goonconfig.internal.ui.components.HeaderMenu
 import org.goonclient.goonconfig.internal.ui.components.Icon
@@ -346,6 +348,17 @@ fun Profiles() {
             }
 
             val state = loadState
+            if (state == LoadState.Idle && activeCategory == ProfileCategory.All && localSearchQuery.isBlank()) {
+                PresetRow(enabled = !busy) { preset ->
+                    var created = ""
+                    runProfileAction(instant = true, onSuccess = {
+                        Notifications.success(
+                            translated("goonconfig.profiles.preset.applied", "%s preset ready", preset.label),
+                            translated("goonconfig.profiles.preset.applied.text", "Switched to the new profile \"%s\". Your other profiles are unchanged.", created),
+                        )
+                    }) { created = preset.apply() }
+                }
+            }
             if (state != LoadState.Idle) {
                 Box(Modifier.weight(1f).fillMaxSize(), contentAlignment = Alignment.Center) {
                     EmptyState(
@@ -434,6 +447,28 @@ fun Profiles() {
             )
         }
         if (busy) ProfileBusyOverlay(busyInstant)
+    }
+}
+
+@Composable
+private fun PresetRow(enabled: Boolean, onApply: (ProfilePreset) -> Unit) {
+    val theme = LocalTheme.current
+    Row(
+        Modifier.fillMaxWidth().padding(horizontal = PageGutter),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Text(
+            translated("goonconfig.profiles.presets", "Start from a preset"),
+            color = theme.textColorSecondary,
+            style = theme.typography.body.copy(fontSize = 12.sp),
+            maxLines = 1,
+        )
+        for (preset in ProfilePreset.entries) {
+            TooltipBox(preset.text) {
+                Chip(preset.label, selected = false, onClick = { onApply(preset) }, icon = preset.icon, enabled = enabled)
+            }
+        }
     }
 }
 

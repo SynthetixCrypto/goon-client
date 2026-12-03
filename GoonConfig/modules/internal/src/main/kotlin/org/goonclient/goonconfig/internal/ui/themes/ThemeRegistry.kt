@@ -22,7 +22,10 @@ object ThemeRegistry {
     private const val CUSTOM_KEY_PREFIX = "custom:"
 
     private val renamedThemes = mapOf(
-        // Names saved by older versions, before the frosted themes were renamed.
+        // Names saved by older versions, before the frosted themes were renamed. The PolyGlass names are what those
+        // versions actually wrote to disk, so they must survive any rebrand of this file
+        "PolyGlass Dark" to "Goon Dark",
+        "PolyGlass Light" to "Goon Light",
         "GoonGlass Dark" to "Goon Dark",
         "GoonGlass Light" to "Goon Light",
     )

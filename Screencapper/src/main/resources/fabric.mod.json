@@ -1,0 +1,65 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${mod_version}",
+    "name": "${mod_name}",
+    "description": "${mod_description}",
+    "authors": [
+        "Deftu"
+    ],
+    "contributors": [
+        {
+            "name": "isXander",
+            "contact": {
+                "homepage": "https://github.com/isXander"
+            }
+        },
+        {
+            "name": "Zetvue"
+        },
+        {
+            "name": "ramidzkh",
+            "contact": {
+                "homepage": "https://github.com/ramidzkh"
+            }
+        },
+        {
+            "name": "Polyfrost",
+            "contact": {
+                "homepage": "https://polyfrost.org"
+            }
+        }
+    ],
+    "icon": "assets/screencapper/logo.png",
+    "contact": {
+        "homepage": "https://deftu.dev/",
+        "issues": "https://github.com/Deftu/Screencapper/issues",
+        "sources": "https://github.com/Deftu/Screencapper"
+    },
+    "license": "AGPL-3.0-or-later",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "dev.deftu.screencapper.Screencapper"
+            }
+        ]
+    },
+    "mixins": [
+        "screencapper.mixins.json"
+    ],
+    "depends": {
+        "minecraft": "${minecraft_version_range}",
+        "fabricloader": ">=${loader_version}",
+        "java": ">=${java_version}",
+        "fabric-language-kotlin": "*",
+        "goonconfigv1": ">=${oneconfig_version}",
+        "gooncompose": ">=3.0.0"
+    },
+    "breaks": {
+        "screenshotmessageenhancer": "*",
+        "screenshotcompression": "*",
+        "fabrishot": "*"
+    }
+}

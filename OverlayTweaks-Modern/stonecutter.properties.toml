@@ -1,0 +1,30 @@
+publish.modrinth = "wql2D9Gj"
+publish.curseforge = "1091693"
+
+mod.name = "Overlay Tweaks"
+mod.id = "overlaytweaks"
+mod.group = "dev.microcontrollers.overlaytweaks"
+mod.description = "Small tweaks to Minecraft's overlays!"
+mod.source = "https://codeberg.org/MicrocontrollersDev/OverlayTweaks"
+mod.issues = "https://codeberg.org/MicrocontrollersDev/OverlayTweaks/issues"
+mod.license = "LGPL-3.0"
+mod.modrinth = "https://modrinth.com/mod/scrolltweaks"
+mod.curseforge = "https://www.curseforge.com/minecraft/mc-mods/scroll-tweaks"
+mod.kofi = "https://ko-fi.com/microcontrollers"
+mod.discord = "https://discord.gg/rejfv9kFJj"
+
+mod.version = "2.0.4"
+
+deps.oneconfig_version = "1.9.5"
+
+["26.3"]
+deps.fabric_api_version = "0.161.0"
+mod.mc_dep = ">=26.3"
+
+["26.2"]
+deps.fabric_api_version = "0.161.0"
+mod.mc_dep = "26.2"
+
+["26.1"]
+deps.fabric_api_version = "0.145.1"
+mod.mc_dep = ">=26.1 <=26.1.2"

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "creativecore",
+  "version": "${creativecore_version}",
+  "name": "CreativeCore API Stub",
+  "description": "A stub of the CreativeCore API that ItemPhysic Lite uses, bundled by ItemPhysic Lite Config so ItemPhysic Lite runs without CreativeCore. Superseded automatically if the real CreativeCore is installed.",
+  "authors": [
+    "Microcontrollers"
+  ],
+  "license": "LGPLv3",
+  "environment": "client",
+  "depends": {
+    "minecraft": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "itemphysicliteconfig",
+      "badges": [
+        "library"
+      ]
+    },
+    "firmament:hide_from_modlist": true
+  }
+}

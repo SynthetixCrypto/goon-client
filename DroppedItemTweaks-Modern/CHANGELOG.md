@@ -1,0 +1,1 @@
+- Fix scaled items being too high

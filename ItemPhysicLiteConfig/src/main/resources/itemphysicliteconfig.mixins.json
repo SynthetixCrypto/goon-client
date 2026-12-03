@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "dev.microcontrollers.itemphysicliteconfig.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

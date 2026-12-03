@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "compatibilityLevel": "${java}",
+  "minVersion": "0.8",
+  "package": "dev.deftu.screencapper.mixin",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "AdvancementEarnedMixin",
+    "ChatAccessor",
+    "ChatMixin",
+    "capture.HideChatMixin",
+    "capture.HideHandMixin",
+    "ScreenshotMixin",
+    "highres.HighResGameRendererMixin",
+    "highres.HighResWindowAccessor",
+    "highres.HighResWindowMixin",
+    "input.CaptureOverlayMixin",
+    "input.KeyInputMixin",
+    "input.MouseButtonMixin",
+    "input.MouseMoveMixin",
+    "input.ScreenshotKeyMixin",
+    "panorama.LeaveWorldMixin",
+    "panorama.LeaveWorldTasksMixin",
+    "panorama.PanoramaGameRendererMixin"
+  ]
+}

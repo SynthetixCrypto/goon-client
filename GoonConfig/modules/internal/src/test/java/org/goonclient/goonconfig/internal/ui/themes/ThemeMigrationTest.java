@@ -22,11 +22,11 @@ class ThemeMigrationTest {
     void themeLoadBeforeConfigInitKeepsRename() throws Exception {
         Path file = Path.of("config", "themes.json");
         Files.createDirectories(file.getParent());
-        Files.writeString(file, "{\"activeTheme\":\"GoonGlass Light\"}");
+        Files.writeString(file, "{\"activeTheme\":\"PolyGlass Light\"}");
         ThemeRegistry.INSTANCE.loadFromConfig();
         CONFIG.preload();
         ThemeRegistry.INSTANCE.loadFromConfig();
-        assertEquals("GoonFrosted Light", ThemeConfig.activeTheme);
+        assertEquals("Goon Light", ThemeConfig.activeTheme);
         assertTrue(ThemeConfig.goonfrostedRenameApplied);
     }
 
@@ -37,16 +37,16 @@ class ThemeMigrationTest {
         Path oldSave = ConfigManager.PROFILES_DIR.resolve("theme-old-save");
         Files.createDirectories(ConfigManager.PROFILES_DIR.resolve("theme-no-save"));
         Files.createDirectories(oldSave);
-        Files.writeString(oldSave.resolve("themes.json"), "{\"activeTheme\":\"GoonGlass Dark\"}");
-        ThemeConfig.activeTheme = "GoonGlass Dark";
+        Files.writeString(oldSave.resolve("themes.json"), "{\"activeTheme\":\"PolyGlass Dark\"}");
+        ThemeConfig.activeTheme = "Goon Glass Dark";
         try {
             ConfigManager.openProfile("theme-no-save");
             ThemeRegistry.INSTANCE.loadFromConfig();
-            assertEquals("GoonGlass Dark", ThemeConfig.activeTheme);
+            assertEquals("Goon Glass Dark", ThemeConfig.activeTheme);
 
             ConfigManager.openProfile("theme-old-save");
             ThemeRegistry.INSTANCE.loadFromConfig();
-            assertEquals("GoonFrosted Dark", ThemeConfig.activeTheme);
+            assertEquals("Goon Dark", ThemeConfig.activeTheme);
         } finally {
             ConfigManager.openProfile("");
         }

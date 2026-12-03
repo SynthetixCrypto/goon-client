@@ -1,0 +1,7 @@
+{
+  "modmenu.descriptionTranslation.itemphysicliteconfig": "${description}",
+  "itemphysicliteconfig.enabled": "Enable Mod",
+  "itemphysicliteconfig.enabled.description": "Enable/Disable item physics.",
+  "itemphysicliteconfig.rotate-speed": "Rotation Speed",
+  "itemphysicliteconfig.rotate-speed.description": "Change the speed items rotate at."
+}

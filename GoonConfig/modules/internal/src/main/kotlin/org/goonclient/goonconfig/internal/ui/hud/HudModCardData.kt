@@ -9,6 +9,7 @@ import org.goonclient.goonconfig.api.hud.v1.Hud
 import org.goonclient.goonconfig.api.hud.v1.HudManager
 import org.goonclient.goonconfig.api.hud.v1.LegacyHudMarker
 import org.goonclient.goonconfig.api.toggle.v1.ModToggle
+import org.goonclient.goonconfig.internal.ui.api.ClientModules
 import org.goonclient.goonconfig.internal.ui.api.ConfigData
 import org.goonclient.goonconfig.internal.ui.api.ConfigRegistry
 import org.goonclient.goonconfig.internal.ui.api.ConfigSource
@@ -110,6 +111,9 @@ internal class HudModCardData(
     override val version: String? = owner?.version
 
     override val source: ConfigSource = owner?.source ?: ConfigSource.OC
+
+    override val clientModule: Boolean
+        get() = ownerId == BUILTIN_HUD_CONFIG_ID || owner?.clientModule == true || ClientModules.isClientModule(ownerId)
 
     override val category: Config.Category = Config.Category.HUD
 

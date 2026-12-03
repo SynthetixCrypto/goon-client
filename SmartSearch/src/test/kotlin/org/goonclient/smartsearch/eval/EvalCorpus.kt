@@ -1,10 +1,11 @@
-@file:OptIn(ExperimentalGoonConfigUiApi::class)
+@file:OptIn(ExperimentalGoonConfigUiApi::class, InternalGoonConfigUiApi::class)
 
 package org.goonclient.smartsearch.eval
 
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import org.goonclient.goonconfig.api.ui.v1.ExperimentalGoonConfigUiApi
+import org.goonclient.goonconfig.api.ui.v1.InternalGoonConfigUiApi
 import org.goonclient.goonconfig.api.ui.v1.internal.SearchInterop
 import org.goonclient.goonconfig.api.ui.v1.search.SearchDocument
 import org.goonclient.goonconfig.api.ui.v1.search.SearchMetadata

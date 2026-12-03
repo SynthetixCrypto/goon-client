@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
+import androidx.compose.foundation.lazy.grid.LazyGridScope
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.runtime.Composable
@@ -83,6 +85,8 @@ import org.goonclient.goonconfig.internal.ui.themes.LocalTheme
 /**
  * The menu's landing page: every module that can be switched on and off, as a grid of tiles with one big
  * enabled/disabled button each
+ *
+ * Goon Client's own modules come first and other mods' toggles after them, under their own headings
  *
  * Mods that only carry settings, hiding, favorites and ordering live on the mod manager page ([Mods])
  */
@@ -174,6 +178,12 @@ private fun ColumnScope.ModulesGrid(modules: List<ConfigData>, enabledStates: Mu
         return
     }
 
+    val (client, mods) = remember(sorted) { sorted.partition { it.clientModule } }
+    // headings only when both kinds are on screen, a page of one kind needs no label
+    val split = client.isNotEmpty() && mods.isNotEmpty()
+    val clientTitle = translated("goonconfig.modules.section.client", "Goon Client")
+    val modsTitle = translated("goonconfig.modules.section.mods", "Mods")
+
     val gridState = rememberRestorableLazyGridState("modules")
     ScrollContainer(
         gridState,
@@ -188,14 +198,38 @@ private fun ColumnScope.ModulesGrid(modules: List<ConfigData>, enabledStates: Mu
             contentPadding = PaddingValues(start = PageGutter, end = PageGutter, bottom = ModuleGap),
             modifier = Modifier.fillMaxSize().scrollFade(gridState),
         ) {
-            items(sorted, key = { it.id }) { module ->
-                ModuleTile(
-                    module,
-                    Modifier.animateItem(placementSpec = Motion.itemPlacementSpec()),
-                    onShown = { enabledStates[module.id] = it },
-                )
-            }
+            moduleSection(clientTitle.takeIf { split }, client, enabledStates)
+            moduleSection(modsTitle.takeIf { split }, mods, enabledStates)
         }
+    }
+}
+
+private fun LazyGridScope.moduleSection(title: String?, modules: List<ConfigData>, enabledStates: MutableMap<String, Boolean>) {
+    if (modules.isEmpty()) return
+    if (title != null) {
+        item(key = "section:$title", span = { GridItemSpan(maxLineSpan) }, contentType = "section") {
+            ModuleSectionHeader(title, modules.size, Modifier.animateItem(placementSpec = Motion.itemPlacementSpec()))
+        }
+    }
+    items(modules, key = { it.id }) { module ->
+        ModuleTile(
+            module,
+            Modifier.animateItem(placementSpec = Motion.itemPlacementSpec()),
+            onShown = { enabledStates[module.id] = it },
+        )
+    }
+}
+
+@Composable
+private fun ModuleSectionHeader(title: String, count: Int, modifier: Modifier = Modifier) {
+    val theme = LocalTheme.current
+    Row(
+        modifier.fillMaxWidth().padding(top = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Text(title.uppercase(), color = theme.textColorSecondary, fontSize = 12.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        Text(count.toString(), color = theme.textColorSecondary.copy(alpha = 0.6f), fontSize = 12.sp, maxLines = 1)
     }
 }
 

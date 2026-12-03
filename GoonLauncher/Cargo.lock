@@ -2838,6 +2838,388 @@ dependencies = [
 ]
 
 [[package]]
+name = "goonclient_app"
+version = "2.13.1"
+dependencies = [
+ "accesskit",
+ "anyhow",
+ "arboard",
+ "base64 0.23.1",
+ "bytes 1.12.1",
+ "cargo-packager-updater",
+ "chrono",
+ "directories",
+ "dunce",
+ "emojis",
+ "freya",
+ "freya-core",
+ "freya-skia-safe",
+ "freya-testing",
+ "freya-winit",
+ "futures-util",
+ "goonclient_auth",
+ "goonclient_cluster",
+ "goonclient_common",
+ "goonclient_content",
+ "goonclient_core",
+ "goonclient_db",
+ "goonclient_events",
+ "goonclient_goonplus",
+ "goonclient_java",
+ "goonclient_macro",
+ "goonclient_mc",
+ "goonclient_net",
+ "goonio",
+ "image",
+ "inventory",
+ "mimalloc",
+ "notify",
+ "open",
+ "percent-encoding",
+ "plusrenderer",
+ "pulldown-cmark",
+ "regex",
+ "rfd",
+ "rust-embed",
+ "serde",
+ "serde_json",
+ "sys-locale",
+ "sysinfo",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+ "url",
+ "uuid 1.26.1",
+ "windows",
+ "winresource",
+ "zbus",
+]
+
+[[package]]
+name = "goonclient_auth"
+version = "2.13.1"
+dependencies = [
+ "base64 0.23.1",
+ "chrono",
+ "goonclient_common",
+ "goonclient_events",
+ "goonclient_net",
+ "goonio",
+ "md-5",
+ "rand 0.10.3",
+ "reqwest 0.13.5",
+ "serde",
+ "serde_json",
+ "sha2 0.11.0",
+ "thiserror 2.0.21",
+ "tokio",
+ "tokio-util",
+ "tracing",
+ "url",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonclient_cluster"
+version = "2.13.1"
+dependencies = [
+ "bytes 1.12.1",
+ "chrono",
+ "goonclient_common",
+ "goonclient_db",
+ "goonclient_net",
+ "goonio",
+ "image",
+ "regex",
+ "reqwest 0.13.5",
+ "serde",
+ "serde_json",
+ "serde_repr",
+ "sqlx",
+ "strum",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+ "trash",
+]
+
+[[package]]
+name = "goonclient_common"
+version = "2.13.1"
+dependencies = [
+ "directories",
+ "interfrost",
+ "serde",
+ "strum",
+ "sysinfo",
+ "thiserror 2.0.21",
+ "url",
+]
+
+[[package]]
+name = "goonclient_content"
+version = "2.13.1"
+dependencies = [
+ "async-trait",
+ "async_zip",
+ "chrono",
+ "futures-lite",
+ "futures-util",
+ "goonclient_common",
+ "goonclient_db",
+ "goonclient_events",
+ "goonclient_net",
+ "goonio",
+ "htmd",
+ "pulldown-cmark",
+ "reqwest 0.13.5",
+ "serde",
+ "serde_json",
+ "sqlx",
+ "thiserror 2.0.21",
+ "tokio",
+ "toml",
+ "tracing",
+ "url",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonclient_core"
+version = "2.13.1"
+dependencies = [
+ "async-compression",
+ "async-stream",
+ "async-tempfile",
+ "async-trait",
+ "async-tungstenite 0.35.0",
+ "async_zip",
+ "base64 0.23.1",
+ "bytes 1.12.1",
+ "chrono",
+ "digest 0.11.3",
+ "directories",
+ "discord-rich-presence",
+ "dunce",
+ "futures-lite",
+ "futures-util",
+ "goonclient_auth",
+ "goonclient_cluster",
+ "goonclient_common",
+ "goonclient_content",
+ "goonclient_db",
+ "goonclient_discord",
+ "goonclient_events",
+ "goonclient_goonplus",
+ "goonclient_java",
+ "goonclient_mc",
+ "goonclient_net",
+ "goonio",
+ "htmd",
+ "image",
+ "indicatif",
+ "interfrost",
+ "libc",
+ "md-5",
+ "parking_lot",
+ "rand 0.10.3",
+ "regex",
+ "reqwest 0.13.5",
+ "reqwest-websocket",
+ "sanitize-filename",
+ "sentry",
+ "sentry-tracing",
+ "serde",
+ "serde_json",
+ "serde_repr",
+ "sha1 0.11.0",
+ "sha2 0.11.0",
+ "sqlx",
+ "strum",
+ "sysinfo",
+ "thiserror 2.0.21",
+ "tokio",
+ "tokio-stream",
+ "tokio-util",
+ "toml",
+ "tracing",
+ "tracing-futures",
+ "tracing-subscriber",
+ "trash",
+ "url",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonclient_db"
+version = "2.13.1"
+dependencies = [
+ "async-tempfile",
+ "chrono",
+ "dunce",
+ "serde",
+ "serde_json",
+ "sqlx",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "goonclient_discord"
+version = "2.13.1"
+dependencies = [
+ "chrono",
+ "discord-rich-presence",
+ "goonclient_common",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "goonclient_events"
+version = "2.13.1"
+dependencies = [
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonclient_goonplus"
+version = "2.13.1"
+dependencies = [
+ "async-tungstenite 0.35.0",
+ "bytes 1.12.1",
+ "chrono",
+ "futures-util",
+ "goonclient_auth",
+ "goonclient_common",
+ "goonclient_events",
+ "goonclient_net",
+ "goonio",
+ "image",
+ "rand 0.10.3",
+ "reqwest 0.13.5",
+ "reqwest-websocket",
+ "serde",
+ "serde_json",
+ "sha1 0.11.0",
+ "thiserror 2.0.21",
+ "tokio",
+ "tokio-util",
+ "tracing",
+ "url",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonclient_java"
+version = "2.13.1"
+dependencies = [
+ "astral-tokio-tar",
+ "async-tempfile",
+ "async-trait",
+ "async_zip",
+ "futures-lite",
+ "futures-util",
+ "goonclient_common",
+ "goonclient_events",
+ "goonclient_net",
+ "goonio",
+ "libc",
+ "reqwest 0.13.5",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+ "url",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
+name = "goonclient_macro"
+version = "2.13.1"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.6",
+]
+
+[[package]]
+name = "goonclient_mc"
+version = "2.13.1"
+dependencies = [
+ "base64 0.23.1",
+ "chrono",
+ "futures-util",
+ "goonclient_common",
+ "goonclient_events",
+ "goonclient_net",
+ "goonio",
+ "interfrost",
+ "reqwest 0.13.5",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+ "url",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonclient_net"
+version = "2.13.1"
+dependencies = [
+ "arc-swap",
+ "async-trait",
+ "bytes 1.12.1",
+ "futures-lite",
+ "futures-util",
+ "goonclient_common",
+ "goonclient_events",
+ "goonio",
+ "reqwest 0.13.5",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+ "url",
+ "uuid 1.26.1",
+]
+
+[[package]]
+name = "goonio"
+version = "2.13.1"
+dependencies = [
+ "astral-tokio-tar",
+ "async-compression",
+ "async-tempfile",
+ "async_zip",
+ "bytes 1.12.1",
+ "digest 0.11.3",
+ "dunce",
+ "futures-lite",
+ "futures-util",
+ "junction",
+ "sanitize-filename",
+ "serde",
+ "serde_json",
+ "sha1 0.11.0",
+ "sha2 0.11.0",
+ "thiserror 2.0.21",
+ "tokio",
+ "tokio-util",
+ "tracing",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "h2"
 version = "0.4.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4647,362 +5029,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
-name = "goonclient_app"
-version = "2.13.1"
-dependencies = [
- "accesskit",
- "anyhow",
- "arboard",
- "base64 0.23.1",
- "bytes 1.12.1",
- "cargo-packager-updater",
- "chrono",
- "directories",
- "dunce",
- "emojis",
- "freya",
- "freya-core",
- "freya-skia-safe",
- "freya-testing",
- "freya-winit",
- "futures-util",
- "image",
- "inventory",
- "mimalloc",
- "notify",
- "goonclient_auth",
- "goonclient_cluster",
- "goonclient_common",
- "goonclient_content",
- "goonclient_core",
- "goonclient_db",
- "goonclient_events",
- "goonclient_java",
- "goonclient_macro",
- "goonclient_mc",
- "goonclient_net",
- "goonclient_goonplus",
- "open",
- "percent-encoding",
- "plusrenderer",
- "goonio",
- "pulldown-cmark",
- "regex",
- "rfd",
- "rust-embed",
- "serde",
- "serde_json",
- "sys-locale",
- "sysinfo",
- "tokio",
- "tracing",
- "tracing-subscriber",
- "url",
- "uuid 1.26.1",
- "windows",
- "winresource",
- "zbus",
-]
-
-[[package]]
-name = "goonclient_auth"
-version = "2.13.1"
-dependencies = [
- "base64 0.23.1",
- "chrono",
- "md-5",
- "goonclient_common",
- "goonclient_events",
- "goonclient_net",
- "goonio",
- "rand 0.10.3",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "sha2 0.11.0",
- "thiserror 2.0.21",
- "tokio",
- "tokio-util",
- "tracing",
- "url",
- "uuid 1.26.1",
-]
-
-[[package]]
-name = "goonclient_cluster"
-version = "2.13.1"
-dependencies = [
- "bytes 1.12.1",
- "chrono",
- "image",
- "goonclient_common",
- "goonclient_db",
- "goonclient_net",
- "goonio",
- "regex",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "serde_repr",
- "sqlx",
- "strum",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
- "trash",
-]
-
-[[package]]
-name = "goonclient_common"
-version = "2.13.1"
-dependencies = [
- "directories",
- "interfrost",
- "serde",
- "strum",
- "sysinfo",
- "thiserror 2.0.21",
- "url",
-]
-
-[[package]]
-name = "goonclient_content"
-version = "2.13.1"
-dependencies = [
- "async-trait",
- "async_zip",
- "chrono",
- "futures-lite",
- "futures-util",
- "htmd",
- "goonclient_common",
- "goonclient_db",
- "goonclient_events",
- "goonclient_net",
- "goonio",
- "pulldown-cmark",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "sqlx",
- "thiserror 2.0.21",
- "tokio",
- "toml",
- "tracing",
- "url",
- "uuid 1.26.1",
-]
-
-[[package]]
-name = "goonclient_core"
-version = "2.13.1"
-dependencies = [
- "async-compression",
- "async-stream",
- "async-tempfile",
- "async-trait",
- "async-tungstenite 0.35.0",
- "async_zip",
- "base64 0.23.1",
- "bytes 1.12.1",
- "chrono",
- "digest 0.11.3",
- "directories",
- "discord-rich-presence",
- "dunce",
- "futures-lite",
- "futures-util",
- "htmd",
- "image",
- "indicatif",
- "interfrost",
- "libc",
- "md-5",
- "goonclient_auth",
- "goonclient_cluster",
- "goonclient_common",
- "goonclient_content",
- "goonclient_db",
- "goonclient_discord",
- "goonclient_events",
- "goonclient_java",
- "goonclient_mc",
- "goonclient_net",
- "goonclient_goonplus",
- "parking_lot",
- "goonio",
- "rand 0.10.3",
- "regex",
- "reqwest 0.13.5",
- "reqwest-websocket",
- "sanitize-filename",
- "sentry",
- "sentry-tracing",
- "serde",
- "serde_json",
- "serde_repr",
- "sha1 0.11.0",
- "sha2 0.11.0",
- "sqlx",
- "strum",
- "sysinfo",
- "thiserror 2.0.21",
- "tokio",
- "tokio-stream",
- "tokio-util",
- "toml",
- "tracing",
- "tracing-futures",
- "tracing-subscriber",
- "trash",
- "url",
- "uuid 1.26.1",
-]
-
-[[package]]
-name = "goonclient_db"
-version = "2.13.1"
-dependencies = [
- "async-tempfile",
- "chrono",
- "dunce",
- "serde",
- "serde_json",
- "sqlx",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "goonclient_discord"
-version = "2.13.1"
-dependencies = [
- "chrono",
- "discord-rich-presence",
- "goonclient_common",
- "tokio",
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
-name = "goonclient_events"
-version = "2.13.1"
-dependencies = [
- "thiserror 2.0.21",
- "tokio",
- "tracing",
- "uuid 1.26.1",
-]
-
-[[package]]
-name = "goonclient_java"
-version = "2.13.1"
-dependencies = [
- "astral-tokio-tar",
- "async-tempfile",
- "async-trait",
- "async_zip",
- "futures-lite",
- "futures-util",
- "libc",
- "goonclient_common",
- "goonclient_events",
- "goonclient_net",
- "goonio",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
- "url",
- "windows-sys 0.61.2",
-]
-
-[[package]]
-name = "goonclient_macro"
-version = "2.13.1"
-dependencies = [
- "proc-macro2",
- "quote",
- "syn 3.0.6",
-]
-
-[[package]]
-name = "goonclient_mc"
-version = "2.13.1"
-dependencies = [
- "base64 0.23.1",
- "chrono",
- "futures-util",
- "interfrost",
- "goonclient_common",
- "goonclient_events",
- "goonclient_net",
- "goonio",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
- "url",
- "uuid 1.26.1",
-]
-
-[[package]]
-name = "goonclient_net"
-version = "2.13.1"
-dependencies = [
- "arc-swap",
- "async-trait",
- "bytes 1.12.1",
- "futures-lite",
- "futures-util",
- "goonclient_common",
- "goonclient_events",
- "goonio",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
- "url",
- "uuid 1.26.1",
-]
-
-[[package]]
-name = "goonclient_goonplus"
-version = "2.13.1"
-dependencies = [
- "async-tungstenite 0.35.0",
- "bytes 1.12.1",
- "chrono",
- "futures-util",
- "image",
- "goonclient_auth",
- "goonclient_common",
- "goonclient_events",
- "goonclient_net",
- "goonio",
- "rand 0.10.3",
- "reqwest 0.13.5",
- "reqwest-websocket",
- "serde",
- "serde_json",
- "sha1 0.11.0",
- "thiserror 2.0.21",
- "tokio",
- "tokio-util",
- "tracing",
- "url",
- "uuid 1.26.1",
-]
-
-[[package]]
 name = "open"
 version = "5.4.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5360,32 +5386,6 @@ name = "pollster"
 version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2f3a9f18d041e6d0e102a0a46750538147e5e8992d3b4873aaafee2520b00ce3"
-
-[[package]]
-name = "goonio"
-version = "2.13.1"
-dependencies = [
- "astral-tokio-tar",
- "async-compression",
- "async-tempfile",
- "async_zip",
- "bytes 1.12.1",
- "digest 0.11.3",
- "dunce",
- "futures-lite",
- "futures-util",
- "junction",
- "sanitize-filename",
- "serde",
- "serde_json",
- "sha1 0.11.0",
- "sha2 0.11.0",
- "thiserror 2.0.21",
- "tokio",
- "tokio-util",
- "tracing",
- "windows-sys 0.61.2",
-]
 
 [[package]]
 name = "portable-atomic"

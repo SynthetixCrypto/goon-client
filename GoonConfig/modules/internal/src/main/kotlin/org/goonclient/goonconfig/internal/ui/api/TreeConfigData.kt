@@ -68,6 +68,9 @@ class TreeConfigData(
         get() = tree.getMetadata<String>("mod_card_description")?.nonBlankOrNull()
             ?: modInfo?.description?.nonBlankOrNull()
 
+    override val clientModule: Boolean
+        get() = ClientModules.isClientModule(id) || ClientModules.isClientModule(modInfo?.id)
+
     override val toggle: ModToggle?
         get() = ModToggles.toggleFor(id) ?: tree.findMasterSwitch()?.let(::PropertyModToggle)
 

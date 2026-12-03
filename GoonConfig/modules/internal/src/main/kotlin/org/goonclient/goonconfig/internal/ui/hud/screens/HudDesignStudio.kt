@@ -1415,9 +1415,6 @@ fun HudDesignStudio(visible: Boolean = true) {
     var islandSearchFocus by remember { mutableStateOf(false) }
     var libraryFilter by remember { mutableStateOf(LibraryFilter.All) }
     var launcherVisible by remember { mutableStateOf(false) }
-    var launcherYields by remember { mutableStateOf(false) }
-    val launcherBounds = remember { arrayOfNulls<Rect>(1) }
-    val launcherPress = remember { floatArrayOf(-1f, -1f) }
     var lingerHud by remember { mutableStateOf<Hud?>(null) }
     var dragTick by remember { mutableIntStateOf(0) }
     val islandInteraction = remember { MutableInteractionSource() }
@@ -1916,13 +1913,6 @@ fun HudDesignStudio(visible: Boolean = true) {
             event.changes.forEach { if (!it.isConsumed) it.consume() }
         }
 
-    fun launcherYieldsAt(pos: Offset): Boolean = launcherBounds[0]?.takeIf { it.contains(pos) }?.let { logo ->
-        val mcToScreen = Platform.screen().mcToScreenScale()
-        topHudAt(pos.x, pos.y, enteredGroup)?.let(::hudBounds)?.let { b ->
-            val r = Rect(b.x, b.y, b.x + b.width, b.y + b.height).scaled(mcToScreen)
-            r.left > logo.left || r.top > logo.top || r.right < logo.right || r.bottom < logo.bottom
-        }
-    } == true
 
     fun inChrome(px: Float, py: Float): Boolean {
         val point = Offset(px, py)
@@ -2286,11 +2276,6 @@ fun HudDesignStudio(visible: Boolean = true) {
             val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
             lastPointerPos[0] = pos.x
             lastPointerPos[1] = pos.y
-            // the launcher stays in the middle like a Lunar menu, stepping aside only for a HUD the pointer is over
-            if (launcherVisible && rootSize.width > 0) {
-                val yields = launcherYieldsAt(pos)
-                if (yields != launcherYields) launcherYields = yields
-            }
             val alt = event.keyboardModifiers.isAltPressed
             if (alt != altHeld) altHeld = alt
             if (anchorPickSources.isNotEmpty()) {
@@ -3656,9 +3641,11 @@ fun HudDesignStudio(visible: Boolean = true) {
             }
         }
 
-        val launcherReachable = launcherVisible && !launcherYields && !islandExpanded &&
+        // the launcher always wins over HUDs under it: stepping aside for them made it vanish under the pointer whenever
+        // a HUD sat in the middle (VanillaHUD's title), so its buttons could not be reached. HUDs it covers stay
+        // reachable from the library and search, and it hides while a HUD is dragged
+        val launcherReachable = launcherVisible && !islandExpanded &&
             !isDragging && !isResizing && !marqueeActive && tourStep == null
-        // hovering a HUD elsewhere on screen leaves it up, only one under the launcher itself makes it step aside
         val launcherShown = launcherReachable
         LaunchedEffect(launcherReachable) { if (!launcherReachable) chromeRects.remove(CHROME_LAUNCHER) }
         val launcherAlpha by Motion.animateFloatAsState(
@@ -3670,32 +3657,10 @@ fun HudDesignStudio(visible: Boolean = true) {
             Box(Modifier.align(Alignment.Center).offset(y = 20.dp).graphicsLayer { alpha = launcherAlpha }) {
                 DisposableEffect(Unit) { onDispose { chromeRects.remove(CHROME_LAUNCHER) } }
                 HudLauncher(
-                    onAction = { action ->
-                        val press = Offset(launcherPress[0], launcherPress[1])
-                        val under = if (launcherYieldsAt(press)) topHudAt(press.x, press.y, enteredGroup) else null
-                        if (under != null) {
-                            UiSounds.play(UiSoundEvent.HUD_SELECT)
-                            Snapshot.withMutableSnapshot {
-                                launcherYields = true
-                                selectedHuds = unitOf(under, enteredGroup)
-                                hoveredHud = under
-                            }
-                        } else if (launcherShown) {
-                            action.open()
-                        }
-                    },
+                    onAction = { action -> if (launcherShown) action.open() },
                     keyName = GoonConfigConfig.goonConfigKeybind.takeIf { it.isBound && !GoonConfigConfig.keybindClosesGui }?.displayName(),
                     interactive = launcherShown,
                     modifier = Modifier
-                        .onGloballyPositioned { coords ->
-                            rootCoords[0]?.takeIf { it.isAttached }?.let { launcherBounds[0] = it.localBoundingBoxOf(coords) }
-                        }
-                        .safePointerEvent(PointerEventType.Press, PointerEventPass.Initial) { event ->
-                            val local = event.changes.firstOrNull()?.position ?: return@safePointerEvent
-                            val origin = launcherBounds[0]?.topLeft ?: Offset.Zero
-                            launcherPress[0] = origin.x + local.x
-                            launcherPress[1] = origin.y + local.y
-                        }
                         .then(if (launcherReachable) Modifier.chromeBlocker(CHROME_LAUNCHER) else Modifier),
                 )
             }

@@ -30,6 +30,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.goonclient.goonconfig.api.config.v1.backend.Backend;
 import org.goonclient.goonconfig.api.config.v1.backend.impl.FileBackend;
+import org.goonclient.goonconfig.api.config.v1.backend.impl.LegacyNames;
 import org.goonclient.goonconfig.api.config.v1.collect.PropertyCollector;
 import org.goonclient.goonconfig.api.config.v1.collect.impl.GoonConfigCollector;
 import org.goonclient.goonconfig.api.config.v1.migrate.MigrationRunner;
@@ -76,6 +77,12 @@ public final class ConfigManager {
     public static final Path PROFILES_DIR = Paths.get("profiles");
     static final Logger LOGGER = LogManager.getLogger("Goon Config/Config");
     private static final List<PropertyCollector> collectors = new ArrayList<>(1);
+
+    static {
+        // builds from before the rename kept these settings in ./oneconfig; must run before the backends below open
+        LegacyNames.adoptFolder(Paths.get("oneconfig"), Paths.get("goonconfig"));
+    }
+
     private static final ConfigManager internal = new ConfigManager(Paths.get("goonconfig"), NightConfigSerializer.ALL);
     private static final ConfigManager core = new ConfigManager(Paths.get("config"), NightConfigSerializer.ALL);
     private static final ConfigManager backup = new ConfigManager(Paths.get("goonconfig", "backup"), NightConfigSerializer.ALL);

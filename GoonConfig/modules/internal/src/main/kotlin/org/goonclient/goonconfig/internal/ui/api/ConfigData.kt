@@ -26,5 +26,8 @@ interface ConfigData {
 
     val toggle: ModToggle? get() = ModToggles.toggleFor(id)
 
+    /** Whether this is one of Goon Client's own modules rather than another mod's settings */
+    val clientModule: Boolean get() = ClientModules.isClientModule(id)
+
     val preview: (@Composable (Modifier) -> Unit)? get() = null
 }

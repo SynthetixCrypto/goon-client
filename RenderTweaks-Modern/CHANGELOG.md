@@ -1,0 +1,2 @@
+- Add Hide Bobbers Hooked On You
+  - Thanks Wyvest!

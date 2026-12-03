@@ -35,11 +35,11 @@ Each folder keeps its own license. The repository root is GPL-3.0 (see `LICENSE`
 
 | License | Folders |
 | --- | --- |
-| GPL-3.0 | BehindYouV3, BetterScreens, Chatting, ColorSaturation, CrashPatch, DataStorageV2, EvergreenHUD, FPSLimiter, ForgeCompat, GlintColorizer, GoonBlur, GoonClient, GoonCrosshair, GoonDebug, GoonFullBright, GoonHitbox, GoonLauncher, GoonNametag, GoonPlus, GoonReflex, GoonTime, GoonWeather, GoonZoom, Legacy-Starlight, LegacySkinLayers, LegacyTweaks, LegacyWaveyCapes, NumericalEnchantments, OverflowAnimationsV2, OverflowParticles, PackManager, REDACTION, ShakeTweaks, SmartSearch, SoundTweaks, Spice, VanillaHUD, flashback-legacy, plusrenderer |
+| GPL-3.0 | BehindYouV3, BetterScreens, ChatBlock, Chatting, ColorSaturation, CrashPatch, DataStorageV2, EvergreenHUD, flashback-legacy, ForgeCompat, FOVChanger, FPSLimiter, GlintColorizer, GoonBlur, GoonClient, GoonCrosshair, GoonDebug, GoonFullBright, GoonHitbox, GoonLauncher, GoonNametag, GoonPlus, GoonReflex, GoonTime, GoonWeather, GoonZoom, Legacy-Starlight, LegacySkinLayers, LegacyTweaks, LegacyWaveyCapes, NumericalEnchantments, OverflowAnimationsV2, OverflowParticles, PackManager, plusrenderer, REDACTION, ShakeTweaks, SmartSearch, SoundTweaks, Spice, TNTCountdown, VanillaHUD |
 | LGPL-3.0 + OneConfig Additional Terms | GoonConfig, GoonCompose |
-| LGPL-3.0 | DamageTint, DroppedItemTweaks, GoonConfigLoader, GoonIO, MountOpacity, RenderTweaks, ScrollTweaks |
+| LGPL-3.0 | DamageTint, DroppedItemTweaks, DroppedItemTweaks-Modern, Freelook, GoonConfigLoader, GoonIO, ItemPhysicLiteConfig, MountOpacity, OverlayTweaks-Modern, RenderTweaks, RenderTweaks-Modern, ScrollTweaks |
 | LGPL-2.1 | JTokens |
-| AGPL-3.0 | AutoText |
+| AGPL-3.0 | AutoText, PolySprint, Screencapper |
 | Apache-2.0 | MediaSession |
 | ISC | isolated-lwjgl3-loader |
 | Unlicense (public domain) | ColoredBedsDataModV1, GoonConfigExampleMod |

@@ -1,0 +1,1 @@
+- Fix Item Shield Height affecting other offhand items

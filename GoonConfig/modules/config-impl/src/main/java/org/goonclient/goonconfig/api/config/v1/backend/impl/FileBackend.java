@@ -60,6 +60,18 @@ public class FileBackend extends Backend {
             addSerializer(s);
         }
         mkdirs(folder);
+        LegacyNames.restoreCorrupted(folder, this::parses);
+    }
+
+    private boolean parses(Path p, String text) {
+        FileSerializer<String> serializer = getSerializer(p);
+        if (serializer == null) return false;
+        try {
+            serializer.deserialize(text);
+            return true;
+        } catch (Exception e) {
+            return false;
+        }
     }
 
     protected static Path mkdirs(Path p) {
@@ -228,7 +240,7 @@ public class FileBackend extends Backend {
             return null;
         }
         try {
-            return serializer.deserialize(src);
+            return serializer.deserialize(LegacyNames.migrate(src));
         } catch (Exception e) {
             LOGGER.error("Failed to load config ID {}, marking file as corrupted, config will be reset!", id, e);
             Files.move(p, folder.resolve(id + ".corrupted"), StandardCopyOption.REPLACE_EXISTING);
@@ -287,7 +299,7 @@ public class FileBackend extends Backend {
                 FileSerializer<String> serializer = getSerializer(p);
                 if (serializer == null) continue;
                 try {
-                    Tree t = serializer.deserialize(read(p));
+                    Tree t = serializer.deserialize(LegacyNames.migrate(read(p)));
                     String id = folder.relativize(p).toString();
                     String separator = p.getFileSystem().getSeparator();
                     if (!"/".equals(separator)) id = id.replace(separator, "/");
