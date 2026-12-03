@@ -1,46 +1,6 @@
-# Build output
-build/
-out/
-bin/
-target/
+# Gradle
 .gradle/
-.kotlin/
-run/
-!**/src/**/run/
-node_modules/
-dist/
-.turbo/
-.svelte-kit/
-*.class
-*.log
-
-# IDEs
-.idea/
-.vscode/
-.fleet/
-*.iml
-*.ipr
-*.iws
-.settings/
-.classpath
-.project
-
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Secrets
-.env
-.env.*
-!.env.example
-*.pem
-*.keystore
-*.jks
-
-# Proprietary Epic Online Services SDK binaries (not redistributable)
-GoonPlus/src/main/resources/natives/*EOSSDK*
-
-# Checked-in binaries the build needs
-!GoonLauncher/packages/goonclient_java/assets/java/JavaInfo.class
-!GoonConfigLoader/common/src/main/resources/assets/goonconfig-loader/ssl/*.jks
+build/
+gradle/wrapper/
+gradlew
+gradlew.bat
